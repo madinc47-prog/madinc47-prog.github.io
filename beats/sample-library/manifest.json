@@ -1,0 +1,1370 @@
+{
+  "v": 1,
+  "name": "Sample library",
+  "note": "Licence-free sample library (CC0, public domain, or IPB Original with no-attribution redistribution). Lazy-load per item.",
+  "cats": [
+    [
+      "nature",
+      "Nature & ambience"
+    ],
+    [
+      "loops",
+      "Drum loops"
+    ],
+    [
+      "one-shots",
+      "One-shots"
+    ],
+    [
+      "vocals",
+      "Vocal chops"
+    ],
+    [
+      "fx",
+      "FX"
+    ],
+    [
+      "voices",
+      "Voices & crowds"
+    ],
+    [
+      "places",
+      "Places"
+    ],
+    [
+      "city",
+      "City & street"
+    ]
+  ],
+  "counts": {
+    "nature": 12,
+    "loops": 8,
+    "one-shots": 19,
+    "vocals": 7,
+    "fx": 8,
+    "voices": 7,
+    "places": 8,
+    "city": 9
+  },
+  "totalBytes": 4328107,
+  "items": [
+    {
+      "id": "nat-rain-light",
+      "name": "Light Rain",
+      "cat": "nature",
+      "file": "nature/nat-rain-light.mp3",
+      "tags": [
+        "rain",
+        "light",
+        "weather",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "nat-rain-heavy",
+      "name": "Heavy Rain",
+      "cat": "nature",
+      "file": "nature/nat-rain-heavy.mp3",
+      "tags": [
+        "rain",
+        "heavy",
+        "weather",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "nat-thunder",
+      "name": "Thunder Clap",
+      "cat": "nature",
+      "file": "nature/nat-thunder.mp3",
+      "tags": [
+        "thunder",
+        "storm",
+        "weather"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 8.0,
+      "bytes": 96906
+    },
+    {
+      "id": "nat-owl",
+      "name": "Barred Owl",
+      "cat": "nature",
+      "file": "nature/nat-owl.mp3",
+      "tags": [
+        "owl",
+        "bird",
+        "night"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 12.0,
+      "bytes": 144866
+    },
+    {
+      "id": "nat-wolves",
+      "name": "Wolf Howl",
+      "cat": "nature",
+      "file": "nature/nat-wolves.mp3",
+      "tags": [
+        "wolf",
+        "wolves",
+        "howl"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 12.0,
+      "bytes": 144866
+    },
+    {
+      "id": "nat-foxes",
+      "name": "Fox Barks",
+      "cat": "nature",
+      "file": "nature/nat-foxes.mp3",
+      "tags": [
+        "fox",
+        "foxes",
+        "bark"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 12.0,
+      "bytes": 144866
+    },
+    {
+      "id": "nat-forest",
+      "name": "Forest Ambience",
+      "cat": "nature",
+      "file": "nature/nat-forest.mp3",
+      "tags": [
+        "forest",
+        "ambience",
+        "nature"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "nat-wind",
+      "name": "Wind",
+      "cat": "nature",
+      "file": "nature/nat-wind.mp3",
+      "tags": [
+        "wind",
+        "weather",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "nat-stream",
+      "name": "Stream",
+      "cat": "nature",
+      "file": "nature/nat-stream.mp3",
+      "tags": [
+        "stream",
+        "river",
+        "water",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "nat-dawn-birds",
+      "name": "Dawn Birds",
+      "cat": "nature",
+      "file": "nature/nat-dawn-birds.mp3",
+      "tags": [
+        "birds",
+        "dawn",
+        "chorus",
+        "morning"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "nat-night-insects",
+      "name": "Night Insects",
+      "cat": "nature",
+      "file": "nature/nat-night-insects.mp3",
+      "tags": [
+        "insects",
+        "crickets",
+        "night",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "nat-ocean",
+      "name": "Ocean Waves",
+      "cat": "nature",
+      "file": "nature/nat-ocean.mp3",
+      "tags": [
+        "ocean",
+        "waves",
+        "beach",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "loop-bouyon-155",
+      "name": "Bouyon Drive",
+      "cat": "loops",
+      "file": "loops/loop-bouyon-155.mp3",
+      "tags": [
+        "loop",
+        "drums",
+        "bouyon",
+        "caribbean"
+      ],
+      "loop": false,
+      "bpm": 155,
+      "key": null,
+      "genre": "Caribbean \u00b7 Bouyon",
+      "kind": null,
+      "duration": 3.097,
+      "bytes": 37973
+    },
+    {
+      "id": "loop-kadans-118",
+      "name": "Kadans Groove",
+      "cat": "loops",
+      "file": "loops/loop-kadans-118.mp3",
+      "tags": [
+        "loop",
+        "drums",
+        "kadans",
+        "caribbean"
+      ],
+      "loop": false,
+      "bpm": 118,
+      "key": null,
+      "genre": "Caribbean \u00b7 Kadans",
+      "kind": null,
+      "duration": 4.068,
+      "bytes": 49572
+    },
+    {
+      "id": "loop-boombap-90",
+      "name": "Boom-Bap Classic",
+      "cat": "loops",
+      "file": "loops/loop-boombap-90.mp3",
+      "tags": [
+        "loop",
+        "drums",
+        "boom-bap",
+        "hip-hop"
+      ],
+      "loop": false,
+      "bpm": 90,
+      "key": null,
+      "genre": "Hip-Hop \u00b7 Boom-Bap",
+      "kind": null,
+      "duration": 5.333,
+      "bytes": 64932
+    },
+    {
+      "id": "loop-trap-140",
+      "name": "Trap Bounce",
+      "cat": "loops",
+      "file": "loops/loop-trap-140.mp3",
+      "tags": [
+        "loop",
+        "drums",
+        "trap"
+      ],
+      "loop": false,
+      "bpm": 140,
+      "key": null,
+      "genre": "Trap",
+      "kind": null,
+      "duration": 3.429,
+      "bytes": 42048
+    },
+    {
+      "id": "loop-drill-142",
+      "name": "Drill Skip",
+      "cat": "loops",
+      "file": "loops/loop-drill-142.mp3",
+      "tags": [
+        "loop",
+        "drums",
+        "drill"
+      ],
+      "loop": false,
+      "bpm": 142,
+      "key": null,
+      "genre": "Drill",
+      "kind": null,
+      "duration": 3.38,
+      "bytes": 41422
+    },
+    {
+      "id": "loop-gfunk-92",
+      "name": "G-Funk Groove",
+      "cat": "loops",
+      "file": "loops/loop-gfunk-92.mp3",
+      "tags": [
+        "loop",
+        "drums",
+        "g-funk",
+        "west-coast"
+      ],
+      "loop": false,
+      "bpm": 92,
+      "key": null,
+      "genre": "West Coast \u00b7 G-Funk",
+      "kind": null,
+      "duration": 5.217,
+      "bytes": 63364
+    },
+    {
+      "id": "os-kick-bouyon",
+      "name": "Bouyon Kick",
+      "cat": "one-shots",
+      "file": "one-shots/os-kick-bouyon.mp3",
+      "tags": [
+        "kick"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "kick",
+      "duration": 0.7,
+      "bytes": 9134
+    },
+    {
+      "id": "os-kick-trap",
+      "name": "Trap Kick",
+      "cat": "one-shots",
+      "file": "one-shots/os-kick-trap.mp3",
+      "tags": [
+        "kick"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "kick",
+      "duration": 0.7,
+      "bytes": 9134
+    },
+    {
+      "id": "os-kick-cooked",
+      "name": "Cooked Kick",
+      "cat": "one-shots",
+      "file": "one-shots/os-kick-cooked.mp3",
+      "tags": [
+        "kick"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "kick",
+      "duration": 0.357,
+      "bytes": 5059
+    },
+    {
+      "id": "os-kick-dw",
+      "name": "DW Open Kick",
+      "cat": "one-shots",
+      "file": "one-shots/os-kick-dw.mp3",
+      "tags": [
+        "kick"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "kick",
+      "duration": 0.64,
+      "bytes": 8507
+    },
+    {
+      "id": "os-snare-trap",
+      "name": "Trap Snare",
+      "cat": "one-shots",
+      "file": "one-shots/os-snare-trap.mp3",
+      "tags": [
+        "snare"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "snare",
+      "duration": 0.6,
+      "bytes": 7880
+    },
+    {
+      "id": "os-snare-drill",
+      "name": "Drill Snare",
+      "cat": "one-shots",
+      "file": "one-shots/os-snare-drill.mp3",
+      "tags": [
+        "snare"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "snare",
+      "duration": 0.6,
+      "bytes": 7880
+    },
+    {
+      "id": "os-snare-boombap",
+      "name": "Boom-Bap Snare",
+      "cat": "one-shots",
+      "file": "one-shots/os-snare-boombap.mp3",
+      "tags": [
+        "snare"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "snare",
+      "duration": 0.545,
+      "bytes": 7253
+    },
+    {
+      "id": "os-clap-tight",
+      "name": "Tight Clap",
+      "cat": "one-shots",
+      "file": "one-shots/os-clap-tight.mp3",
+      "tags": [
+        "clap"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "clap",
+      "duration": 0.599,
+      "bytes": 7880
+    },
+    {
+      "id": "os-clap-hand",
+      "name": "Hand Clap",
+      "cat": "one-shots",
+      "file": "one-shots/os-clap-hand.mp3",
+      "tags": [
+        "clap"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "clap",
+      "duration": 0.435,
+      "bytes": 5999
+    },
+    {
+      "id": "os-clap-disco",
+      "name": "Stacked Clap",
+      "cat": "one-shots",
+      "file": "one-shots/os-clap-disco.mp3",
+      "tags": [
+        "clap"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "clap",
+      "duration": 0.236,
+      "bytes": 3805
+    },
+    {
+      "id": "os-hat-crisp",
+      "name": "Crisp Hat",
+      "cat": "one-shots",
+      "file": "one-shots/os-hat-crisp.mp3",
+      "tags": [
+        "hat"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "hat",
+      "duration": 0.183,
+      "bytes": 2865
+    },
+    {
+      "id": "os-hat-trap",
+      "name": "Trap Tight Hat",
+      "cat": "one-shots",
+      "file": "one-shots/os-hat-trap.mp3",
+      "tags": [
+        "hat"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "hat",
+      "duration": 0.161,
+      "bytes": 2865
+    },
+    {
+      "id": "os-hat-dusty",
+      "name": "Dusty Hat",
+      "cat": "one-shots",
+      "file": "one-shots/os-hat-dusty.mp3",
+      "tags": [
+        "hat"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "hat",
+      "duration": 0.236,
+      "bytes": 3805
+    },
+    {
+      "id": "os-perc-clave",
+      "name": "Clave",
+      "cat": "one-shots",
+      "file": "one-shots/os-perc-clave.mp3",
+      "tags": [
+        "perc"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "perc",
+      "duration": 0.109,
+      "bytes": 2238
+    },
+    {
+      "id": "os-perc-cowbell",
+      "name": "Cowbell",
+      "cat": "one-shots",
+      "file": "one-shots/os-perc-cowbell.mp3",
+      "tags": [
+        "perc"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "perc",
+      "duration": 0.3,
+      "bytes": 4432
+    },
+    {
+      "id": "os-perc-shaker",
+      "name": "Shaker",
+      "cat": "one-shots",
+      "file": "one-shots/os-perc-shaker.mp3",
+      "tags": [
+        "perc"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "perc",
+      "duration": 0.16,
+      "bytes": 2865
+    },
+    {
+      "id": "os-808-clean",
+      "name": "808 Long Clean",
+      "cat": "one-shots",
+      "file": "one-shots/os-808-clean.mp3",
+      "tags": [
+        "808"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "808",
+      "duration": 3.2,
+      "bytes": 39227
+    },
+    {
+      "id": "os-808-knock",
+      "name": "808 Short Knock",
+      "cat": "one-shots",
+      "file": "one-shots/os-808-knock.mp3",
+      "tags": [
+        "808"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "808",
+      "duration": 0.699,
+      "bytes": 9134
+    },
+    {
+      "id": "os-808-sine",
+      "name": "808 Round Sine",
+      "cat": "one-shots",
+      "file": "one-shots/os-808-sine.mp3",
+      "tags": [
+        "808"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "808",
+      "duration": 1.798,
+      "bytes": 22300
+    },
+    {
+      "id": "vox-hey-low",
+      "name": "Hey (low)",
+      "cat": "vocals",
+      "file": "vocals/vox-hey-low.mp3",
+      "tags": [
+        "chop"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "chop",
+      "duration": 0.469,
+      "bytes": 6313
+    },
+    {
+      "id": "vox-hey-trap",
+      "name": "Trap Hey",
+      "cat": "vocals",
+      "file": "vocals/vox-hey-trap.mp3",
+      "tags": [
+        "chop"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "chop",
+      "duration": 0.714,
+      "bytes": 9448
+    },
+    {
+      "id": "vox-hey-fx",
+      "name": "Hey (FX)",
+      "cat": "vocals",
+      "file": "vocals/vox-hey-fx.mp3",
+      "tags": [
+        "chop"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "chop",
+      "duration": 1.011,
+      "bytes": 12896
+    },
+    {
+      "id": "vox-chop-1",
+      "name": "Female Chop 1",
+      "cat": "vocals",
+      "file": "vocals/vox-chop-1.mp3",
+      "tags": [
+        "chop"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "chop",
+      "duration": 0.36,
+      "bytes": 5059
+    },
+    {
+      "id": "vox-chop-2",
+      "name": "Female Chop 2",
+      "cat": "vocals",
+      "file": "vocals/vox-chop-2.mp3",
+      "tags": [
+        "chop"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "chop",
+      "duration": 1.2,
+      "bytes": 15090
+    },
+    {
+      "id": "vox-chop-bm",
+      "name": "Vox Chop Bbm 1",
+      "cat": "vocals",
+      "file": "vocals/vox-chop-bm.mp3",
+      "tags": [
+        "chop"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": "Bbm",
+      "genre": null,
+      "kind": "chop",
+      "duration": 1.0,
+      "bytes": 12896
+    },
+    {
+      "id": "vox-chop-gm",
+      "name": "Vox Chop Gm 1",
+      "cat": "vocals",
+      "file": "vocals/vox-chop-gm.mp3",
+      "tags": [
+        "chop"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": "Gm",
+      "genre": null,
+      "kind": "chop",
+      "duration": 0.511,
+      "bytes": 6940
+    },
+    {
+      "id": "fx-riser-2s",
+      "name": "Noise Riser 2s",
+      "cat": "fx",
+      "file": "fx/fx-riser-2s.mp3",
+      "tags": [
+        "riser"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "riser",
+      "duration": 1.697,
+      "bytes": 21046
+    },
+    {
+      "id": "fx-riser-4s",
+      "name": "Noise Riser 4s",
+      "cat": "fx",
+      "file": "fx/fx-riser-4s.mp3",
+      "tags": [
+        "riser"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "riser",
+      "duration": 3.378,
+      "bytes": 41422
+    },
+    {
+      "id": "fx-downlifter",
+      "name": "Warped Downlifter",
+      "cat": "fx",
+      "file": "fx/fx-downlifter.mp3",
+      "tags": [
+        "downlifter"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "downlifter",
+      "duration": 6.0,
+      "bytes": 72768
+    },
+    {
+      "id": "fx-impact",
+      "name": "Boom Impact",
+      "cat": "fx",
+      "file": "fx/fx-impact.mp3",
+      "tags": [
+        "impact"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "impact",
+      "duration": 2.498,
+      "bytes": 30764
+    },
+    {
+      "id": "fx-sub-drop",
+      "name": "Sub Drop",
+      "cat": "fx",
+      "file": "fx/fx-sub-drop.mp3",
+      "tags": [
+        "impact"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "impact",
+      "duration": 2.5,
+      "bytes": 30764
+    },
+    {
+      "id": "fx-vinyl",
+      "name": "Vinyl Crackle",
+      "cat": "fx",
+      "file": "fx/fx-vinyl.mp3",
+      "tags": [
+        "vinyl"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "vinyl",
+      "duration": 4.947,
+      "bytes": 40167
+    },
+    {
+      "id": "fx-airhorn",
+      "name": "Air Horn",
+      "cat": "fx",
+      "file": "fx/fx-airhorn.mp3",
+      "tags": [
+        "airhorn"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "genre": null,
+      "kind": "airhorn",
+      "duration": 0.789,
+      "bytes": 10388
+    },
+    {
+      "id": "loop-house-124",
+      "name": "House Four-on-the-Floor",
+      "cat": "loops",
+      "file": "loops/loop-house-124.mp3",
+      "tags": [
+        "loop",
+        "drums",
+        "house"
+      ],
+      "loop": false,
+      "bpm": 124,
+      "key": null,
+      "genre": "House",
+      "duration": 3.871,
+      "bytes": 47377
+    },
+    {
+      "id": "loop-reggae-76",
+      "name": "Reggae One-Drop",
+      "cat": "loops",
+      "file": "loops/loop-reggae-76.mp3",
+      "tags": [
+        "loop",
+        "drums",
+        "reggae",
+        "caribbean"
+      ],
+      "loop": false,
+      "bpm": 76,
+      "key": null,
+      "genre": "Caribbean \u00b7 Reggae",
+      "duration": 6.316,
+      "bytes": 76530
+    },
+    {
+      "id": "fx-sweep",
+      "name": "Noise Sweep Up",
+      "cat": "fx",
+      "file": "fx/fx-sweep.mp3",
+      "tags": [
+        "fx",
+        "sweep"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "kind": "sweep",
+      "duration": 2.4,
+      "bytes": 29510
+    },
+    {
+      "id": "voi-crowd-talk",
+      "name": "Crowd Talk",
+      "cat": "voices",
+      "file": "voices/voi-crowd-talk.mp3",
+      "tags": [
+        "voices",
+        "crowd",
+        "talk",
+        "chatter",
+        "walla"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "voi-people-talking",
+      "name": "People Talking",
+      "cat": "voices",
+      "file": "voices/voi-people-talking.mp3",
+      "tags": [
+        "voices",
+        "talk",
+        "chatter",
+        "crowd",
+        "walla"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "voi-laughter",
+      "name": "Laughter",
+      "cat": "voices",
+      "file": "voices/voi-laughter.mp3",
+      "tags": [
+        "voices",
+        "laughter",
+        "laugh",
+        "crowd"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 6.579,
+      "bytes": 79665
+    },
+    {
+      "id": "voi-applause",
+      "name": "Applause",
+      "cat": "voices",
+      "file": "voices/voi-applause.mp3",
+      "tags": [
+        "voices",
+        "applause",
+        "clap",
+        "crowd"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 8.0,
+      "bytes": 96906
+    },
+    {
+      "id": "voi-cheer",
+      "name": "Cheering Crowd",
+      "cat": "voices",
+      "file": "voices/voi-cheer.mp3",
+      "tags": [
+        "voices",
+        "cheer",
+        "cheering",
+        "crowd",
+        "applause"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 11.0,
+      "bytes": 132955
+    },
+    {
+      "id": "voi-kids",
+      "name": "Kids Playing",
+      "cat": "voices",
+      "file": "voices/voi-kids.mp3",
+      "tags": [
+        "voices",
+        "kids",
+        "children",
+        "playground",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "voi-party",
+      "name": "Party Crowd",
+      "cat": "voices",
+      "file": "voices/voi-party.mp3",
+      "tags": [
+        "voices",
+        "party",
+        "crowd",
+        "walla",
+        "chatter"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "plc-restaurant",
+      "name": "Restaurant Crowd",
+      "cat": "places",
+      "file": "places/plc-restaurant.mp3",
+      "tags": [
+        "places",
+        "restaurant",
+        "crowd",
+        "walla",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "plc-bar",
+      "name": "Busy Bar",
+      "cat": "places",
+      "file": "places/plc-bar.mp3",
+      "tags": [
+        "places",
+        "bar",
+        "restaurant",
+        "crowd",
+        "walla",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "plc-airport",
+      "name": "Airport Terminal",
+      "cat": "places",
+      "file": "places/plc-airport.mp3",
+      "tags": [
+        "places",
+        "airport",
+        "terminal",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "plc-market",
+      "name": "Market Crowd",
+      "cat": "places",
+      "file": "places/plc-market.mp3",
+      "tags": [
+        "places",
+        "market",
+        "crowd",
+        "street",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "plc-church",
+      "name": "Church Crowd",
+      "cat": "places",
+      "file": "places/plc-church.mp3",
+      "tags": [
+        "places",
+        "church",
+        "crowd",
+        "murmur",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "plc-car-interior",
+      "name": "Car Interior",
+      "cat": "places",
+      "file": "places/plc-car-interior.mp3",
+      "tags": [
+        "places",
+        "car",
+        "interior",
+        "engine",
+        "vehicle"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 5.883,
+      "bytes": 71515
+    },
+    {
+      "id": "plc-bus-interior",
+      "name": "Bus Interior",
+      "cat": "places",
+      "file": "places/plc-bus-interior.mp3",
+      "tags": [
+        "places",
+        "bus",
+        "interior",
+        "vehicle",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "plc-phone",
+      "name": "Phone Ring",
+      "cat": "places",
+      "file": "places/plc-phone.mp3",
+      "tags": [
+        "places",
+        "phone",
+        "ring",
+        "telephone"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 4.301,
+      "bytes": 52393
+    },
+    {
+      "id": "city-street",
+      "name": "Busy City Street",
+      "cat": "city",
+      "file": "city/city-street.mp3",
+      "tags": [
+        "city",
+        "street",
+        "traffic",
+        "horn",
+        "pedestrians",
+        "ambience"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 10.96,
+      "bytes": 88232
+    },
+    {
+      "id": "city-car-pass",
+      "name": "Car Pass",
+      "cat": "city",
+      "file": "city/city-car-pass.mp3",
+      "tags": [
+        "city",
+        "car",
+        "pass",
+        "vehicle",
+        "traffic"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 7.903,
+      "bytes": 95652
+    },
+    {
+      "id": "city-bus-pass",
+      "name": "Bus Pass",
+      "cat": "city",
+      "file": "city/city-bus-pass.mp3",
+      "tags": [
+        "city",
+        "bus",
+        "pass",
+        "vehicle",
+        "traffic"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 12.0,
+      "bytes": 144866
+    },
+    {
+      "id": "city-moto-pass",
+      "name": "Motorbike Pass",
+      "cat": "city",
+      "file": "city/city-moto-pass.mp3",
+      "tags": [
+        "city",
+        "motorbike",
+        "motorcycle",
+        "pass",
+        "vehicle"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 8.0,
+      "bytes": 96906
+    },
+    {
+      "id": "city-truck-pass",
+      "name": "Truck Pass",
+      "cat": "city",
+      "file": "city/city-truck-pass.mp3",
+      "tags": [
+        "city",
+        "truck",
+        "pass",
+        "vehicle",
+        "traffic"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 12.0,
+      "bytes": 144866
+    },
+    {
+      "id": "city-horn",
+      "name": "Car Horn",
+      "cat": "city",
+      "file": "city/city-horn.mp3",
+      "tags": [
+        "city",
+        "horn",
+        "car",
+        "traffic"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 0.282,
+      "bytes": 4119
+    },
+    {
+      "id": "city-engine-idle",
+      "name": "Engine Idle",
+      "cat": "city",
+      "file": "city/city-engine-idle.mp3",
+      "tags": [
+        "city",
+        "engine",
+        "idle",
+        "car",
+        "vehicle"
+      ],
+      "loop": true,
+      "bpm": null,
+      "key": null,
+      "duration": 4.3,
+      "bytes": 52393
+    },
+    {
+      "id": "city-engine-rev",
+      "name": "Engine Rev",
+      "cat": "city",
+      "file": "city/city-engine-rev.mp3",
+      "tags": [
+        "city",
+        "engine",
+        "rev",
+        "car",
+        "vehicle"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 6.936,
+      "bytes": 84053
+    },
+    {
+      "id": "city-siren",
+      "name": "Siren Pass",
+      "cat": "city",
+      "file": "city/city-siren.mp3",
+      "tags": [
+        "city",
+        "siren",
+        "emergency",
+        "traffic",
+        "pass"
+      ],
+      "loop": false,
+      "bpm": null,
+      "key": null,
+      "duration": 11.0,
+      "bytes": 132955
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "version": "20261130upd-d592f1d-c59f3266",
+  "builtAt": "2026-12-01T00:28:50.065Z",
+  "note": "Site-wide deploy stamp. Bumped on every push so shared/*.js and any suite change reach every app."
+}

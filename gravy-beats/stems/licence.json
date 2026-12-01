@@ -1,0 +1,1798 @@
+{
+  "v": 1,
+  "rule": "Fully licence-free only: CC0 1.0, public domain, or no-attribution any-use including redistribution. No CC-BY, attribution-required, or non-commercial sources.",
+  "attribution": "IPB Original — original arrangements rendered from Gravy Beats' own engine and its vendored CC0 / public-domain instrument samples. Licence-free: no attribution required, any use including redistribution. No third-party multitrack stems and no copyrighted reference audio were used.",
+  "processing": "Offline render of each layer (16 or 32 bars), peak-normalise to -0.3 dBFS, encode stereo MP3 at 128 kbps. Re-rendered against the CC0 instrument bank so no stem uses a credit-required (CC-BY) sound.",
+  "instruments": [
+    "FreePats Upright Piano KW (CC0) — piano, kompa piano",
+    "FreePats FM Synthesized Piano #1 (CC0) — e-piano, reggae keys",
+    "FreePats Drawbar / Percussive / Rock organ emulations (CC0) — organ and Caribbean organ voices",
+    "Freesound 330410 Harmonium Samples — All Keys and Drones by donyaquick (CC0) — chutney harmonium",
+    "VSCO 2 Community Edition violin/viola/cello sections layered (CC0) — strings",
+    "VSCO 2 Community Edition trumpet and trombone short notes layered (CC0) — soca stabs / horns",
+    "FreePats New Age synth pad (CC0) — pad",
+    "Already-vendored CC0 drums, percussion, FreePats bass and guitars, steelpan (Unlicense), conch (Freesound 64830, CC0)"
+  ],
+  "files": [
+    {
+      "id": "classic-sunday-keys-drums",
+      "file": "classic/sunday-keys/Sunday-Keys_Drums.mp3",
+      "name": "Sunday Keys — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-classic-1",
+      "styleId": "classic",
+      "tempo": 92,
+      "bars": 16,
+      "durationSec": 41.99,
+      "peak": 0.692,
+      "sounds": [
+        "acoustic"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "classic-sunday-keys-chords",
+      "file": "classic/sunday-keys/Sunday-Keys_Chords.mp3",
+      "name": "Sunday Keys — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-classic-1",
+      "styleId": "classic",
+      "tempo": 92,
+      "bars": 16,
+      "durationSec": 41.99,
+      "peak": 0.666,
+      "sounds": [
+        "piano"
+      ],
+      "insts": [
+        "piano"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "classic-sunday-keys-bass",
+      "file": "classic/sunday-keys/Sunday-Keys_Bass.mp3",
+      "name": "Sunday Keys — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-classic-1",
+      "styleId": "classic",
+      "tempo": 92,
+      "bars": 16,
+      "durationSec": 41.99,
+      "peak": 0.306,
+      "sounds": [
+        "bass"
+      ],
+      "insts": [
+        "bass"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "classic-night-drive-drums",
+      "file": "classic/night-drive/Night-Drive_Drums.mp3",
+      "name": "Night Drive — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-classic-2",
+      "styleId": "classic",
+      "tempo": 108,
+      "bars": 16,
+      "durationSec": 35.81,
+      "peak": 0.738,
+      "sounds": [
+        "acoustic"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "classic-night-drive-chords",
+      "file": "classic/night-drive/Night-Drive_Chords.mp3",
+      "name": "Night Drive — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-classic-2",
+      "styleId": "classic",
+      "tempo": 108,
+      "bars": 16,
+      "durationSec": 35.81,
+      "peak": 0.784,
+      "sounds": [
+        "epiano"
+      ],
+      "insts": [
+        "epiano"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "classic-night-drive-bass",
+      "file": "classic/night-drive/Night-Drive_Bass.mp3",
+      "name": "Night Drive — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-classic-2",
+      "styleId": "classic",
+      "tempo": 108,
+      "bars": 16,
+      "durationSec": 35.81,
+      "peak": 0.305,
+      "sounds": [
+        "bass"
+      ],
+      "insts": [
+        "bass"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-jump-up-morning-drums",
+      "file": "bouyon/jump-up-morning/Jump-Up-Morning_Drums.mp3",
+      "name": "Jump-Up Morning — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-1",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.908,
+      "sounds": [
+        "bouyon"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-jump-up-morning-perc",
+      "file": "bouyon/jump-up-morning/Jump-Up-Morning_Perc.mp3",
+      "name": "Jump-Up Morning — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-1",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.542,
+      "sounds": [
+        "bouyon"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-jump-up-morning-chords",
+      "file": "bouyon/jump-up-morning/Jump-Up-Morning_Chords.mp3",
+      "name": "Jump-Up Morning — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-1",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.437,
+      "sounds": [
+        "horns"
+      ],
+      "insts": [
+        "brass"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-jump-up-morning-bass",
+      "file": "bouyon/jump-up-morning/Jump-Up-Morning_Bass.mp3",
+      "name": "Jump-Up Morning — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-1",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.315,
+      "sounds": [
+        "bassPick"
+      ],
+      "insts": [
+        "basspick"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-hook-run-drums",
+      "file": "bouyon/hook-run/Hook-Run_Drums.mp3",
+      "name": "Hook Run — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-2",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.898,
+      "sounds": [
+        "bouyon"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-hook-run-perc",
+      "file": "bouyon/hook-run/Hook-Run_Perc.mp3",
+      "name": "Hook Run — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-2",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.541,
+      "sounds": [
+        "bouyon"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-hook-run-lead",
+      "file": "bouyon/hook-run/Hook-Run_Lead.mp3",
+      "name": "Hook Run — Lead",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-2",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.431,
+      "sounds": [
+        "organ"
+      ],
+      "insts": [
+        "organ"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-hook-run-bass",
+      "file": "bouyon/hook-run/Hook-Run_Bass.mp3",
+      "name": "Hook Run — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-2",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.315,
+      "sounds": [
+        "bassPick"
+      ],
+      "insts": [
+        "basspick"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-tanbou-street-drums",
+      "file": "bouyon/tanbou-street/Tanbou-Street_Drums.mp3",
+      "name": "Tanbou Street — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-3",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.899,
+      "sounds": [
+        "bouyon"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-tanbou-street-perc",
+      "file": "bouyon/tanbou-street/Tanbou-Street_Perc.mp3",
+      "name": "Tanbou Street — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-3",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.698,
+      "sounds": [
+        "bouyon"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-tanbou-street-chords",
+      "file": "bouyon/tanbou-street/Tanbou-Street_Chords.mp3",
+      "name": "Tanbou Street — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-3",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.655,
+      "sounds": [
+        "organ"
+      ],
+      "insts": [
+        "organ"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-tanbou-street-bass",
+      "file": "bouyon/tanbou-street/Tanbou-Street_Bass.mp3",
+      "name": "Tanbou Street — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-3",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.315,
+      "sounds": [
+        "bassPick"
+      ],
+      "insts": [
+        "basspick"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-pickup-roll-drums",
+      "file": "bouyon/pickup-roll/Pickup-Roll_Drums.mp3",
+      "name": "Pickup Roll — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-4",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.966,
+      "sounds": [
+        "bouyon"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-pickup-roll-perc",
+      "file": "bouyon/pickup-roll/Pickup-Roll_Perc.mp3",
+      "name": "Pickup Roll — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-4",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.558,
+      "sounds": [
+        "bouyon"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-pickup-roll-lead",
+      "file": "bouyon/pickup-roll/Pickup-Roll_Lead.mp3",
+      "name": "Pickup Roll — Lead",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-4",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.434,
+      "sounds": [
+        "organ"
+      ],
+      "insts": [
+        "organ"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "bouyon-pickup-roll-bass",
+      "file": "bouyon/pickup-roll/Pickup-Roll_Bass.mp3",
+      "name": "Pickup Roll — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-bouyon-4",
+      "styleId": "bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.335,
+      "sounds": [
+        "bassPick"
+      ],
+      "insts": [
+        "basspick"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "guyana-sunset-riddim-drums",
+      "file": "guyana/sunset-riddim/Sunset-Riddim_Drums.mp3",
+      "name": "Sunset Riddim — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-guyana-1",
+      "styleId": "guyana",
+      "tempo": 100,
+      "bars": 16,
+      "durationSec": 38.65,
+      "peak": 0.743,
+      "sounds": [
+        "guyana"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "guyana-sunset-riddim-perc",
+      "file": "guyana/sunset-riddim/Sunset-Riddim_Perc.mp3",
+      "name": "Sunset Riddim — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-guyana-1",
+      "styleId": "guyana",
+      "tempo": 100,
+      "bars": 16,
+      "durationSec": 38.65,
+      "peak": 0.636,
+      "sounds": [
+        "guyana"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "guyana-sunset-riddim-chords",
+      "file": "guyana/sunset-riddim/Sunset-Riddim_Chords.mp3",
+      "name": "Sunset Riddim — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-guyana-1",
+      "styleId": "guyana",
+      "tempo": 100,
+      "bars": 16,
+      "durationSec": 38.65,
+      "peak": 0.375,
+      "sounds": [
+        "guyanaOrgan"
+      ],
+      "insts": [
+        "organperc"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "guyana-sunset-riddim-bass",
+      "file": "guyana/sunset-riddim/Sunset-Riddim_Bass.mp3",
+      "name": "Sunset Riddim — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-guyana-1",
+      "styleId": "guyana",
+      "tempo": 100,
+      "bars": 16,
+      "durationSec": 38.65,
+      "peak": 0.313,
+      "sounds": [
+        "bassPick"
+      ],
+      "insts": [
+        "basspick"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "guyana-village-dance-drums",
+      "file": "guyana/village-dance/Village-Dance_Drums.mp3",
+      "name": "Village Dance — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-guyana-2",
+      "styleId": "guyana",
+      "tempo": 106,
+      "bars": 16,
+      "durationSec": 36.48,
+      "peak": 0.835,
+      "sounds": [
+        "guyana"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "guyana-village-dance-perc",
+      "file": "guyana/village-dance/Village-Dance_Perc.mp3",
+      "name": "Village Dance — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-guyana-2",
+      "styleId": "guyana",
+      "tempo": 106,
+      "bars": 16,
+      "durationSec": 36.48,
+      "peak": 0.818,
+      "sounds": [
+        "guyana"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "guyana-village-dance-lead",
+      "file": "guyana/village-dance/Village-Dance_Lead.mp3",
+      "name": "Village Dance — Lead",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-guyana-2",
+      "styleId": "guyana",
+      "tempo": 106,
+      "bars": 16,
+      "durationSec": 36.48,
+      "peak": 0.252,
+      "sounds": [
+        "chutneyHarmonium"
+      ],
+      "insts": [
+        "harmonium"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "guyana-village-dance-bass",
+      "file": "guyana/village-dance/Village-Dance_Bass.mp3",
+      "name": "Village Dance — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-guyana-2",
+      "styleId": "guyana",
+      "tempo": 106,
+      "bars": 16,
+      "durationSec": 36.48,
+      "peak": 0.313,
+      "sounds": [
+        "bassPick"
+      ],
+      "insts": [
+        "basspick"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "chutney-wedding-jam-drums",
+      "file": "chutney/wedding-jam/Wedding-Jam_Drums.mp3",
+      "name": "Wedding Jam — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-chutney-1",
+      "styleId": "chutney",
+      "tempo": 146,
+      "bars": 32,
+      "durationSec": 52.85,
+      "peak": 0.57,
+      "sounds": [
+        "chutney"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "chutney-wedding-jam-perc",
+      "file": "chutney/wedding-jam/Wedding-Jam_Perc.mp3",
+      "name": "Wedding Jam — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-chutney-1",
+      "styleId": "chutney",
+      "tempo": 146,
+      "bars": 32,
+      "durationSec": 52.85,
+      "peak": 0.831,
+      "sounds": [
+        "chutney"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "chutney-wedding-jam-lead",
+      "file": "chutney/wedding-jam/Wedding-Jam_Lead.mp3",
+      "name": "Wedding Jam — Lead",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-chutney-1",
+      "styleId": "chutney",
+      "tempo": 146,
+      "bars": 32,
+      "durationSec": 52.85,
+      "peak": 0.317,
+      "sounds": [
+        "chutneyHarmonium"
+      ],
+      "insts": [
+        "harmonium"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "chutney-wedding-jam-bass",
+      "file": "chutney/wedding-jam/Wedding-Jam_Bass.mp3",
+      "name": "Wedding Jam — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-chutney-1",
+      "styleId": "chutney",
+      "tempo": 146,
+      "bars": 32,
+      "durationSec": 52.85,
+      "peak": 0.313,
+      "sounds": [
+        "bassPick"
+      ],
+      "insts": [
+        "basspick"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "chutney-strings-fete-drums",
+      "file": "chutney/strings-fete/Strings-Fete_Drums.mp3",
+      "name": "Strings Fete — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-chutney-2",
+      "styleId": "chutney",
+      "tempo": 152,
+      "bars": 32,
+      "durationSec": 50.78,
+      "peak": 0.805,
+      "sounds": [
+        "chutney"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "chutney-strings-fete-perc",
+      "file": "chutney/strings-fete/Strings-Fete_Perc.mp3",
+      "name": "Strings Fete — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-chutney-2",
+      "styleId": "chutney",
+      "tempo": 152,
+      "bars": 32,
+      "durationSec": 50.78,
+      "peak": 0.917,
+      "sounds": [
+        "chutney"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "chutney-strings-fete-chords",
+      "file": "chutney/strings-fete/Strings-Fete_Chords.mp3",
+      "name": "Strings Fete — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-chutney-2",
+      "styleId": "chutney",
+      "tempo": 152,
+      "bars": 32,
+      "durationSec": 50.78,
+      "peak": 0.822,
+      "sounds": [
+        "chutneyStrings"
+      ],
+      "insts": [
+        "strspic"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "chutney-strings-fete-bass",
+      "file": "chutney/strings-fete/Strings-Fete_Bass.mp3",
+      "name": "Strings Fete — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-chutney-2",
+      "styleId": "chutney",
+      "tempo": 152,
+      "bars": 32,
+      "durationSec": 50.78,
+      "peak": 0.313,
+      "sounds": [
+        "bassPick"
+      ],
+      "insts": [
+        "basspick"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "soca-road-fete-drums",
+      "file": "soca/road-fete/Road-Fete_Drums.mp3",
+      "name": "Road Fete — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-soca-1",
+      "styleId": "soca",
+      "tempo": 156,
+      "bars": 32,
+      "durationSec": 49.48,
+      "peak": 0.73,
+      "sounds": [
+        "soca"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "soca-road-fete-perc",
+      "file": "soca/road-fete/Road-Fete_Perc.mp3",
+      "name": "Road Fete — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-soca-1",
+      "styleId": "soca",
+      "tempo": 156,
+      "bars": 32,
+      "durationSec": 49.48,
+      "peak": 0.641,
+      "sounds": [
+        "soca"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "soca-road-fete-chords",
+      "file": "soca/road-fete/Road-Fete_Chords.mp3",
+      "name": "Road Fete — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-soca-1",
+      "styleId": "soca",
+      "tempo": 156,
+      "bars": 32,
+      "durationSec": 49.48,
+      "peak": 0.414,
+      "sounds": [
+        "socaStab"
+      ],
+      "insts": [
+        "brass"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "soca-road-fete-bass",
+      "file": "soca/road-fete/Road-Fete_Bass.mp3",
+      "name": "Road Fete — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-soca-1",
+      "styleId": "soca",
+      "tempo": 156,
+      "bars": 32,
+      "durationSec": 49.48,
+      "peak": 0.313,
+      "sounds": [
+        "bassPick"
+      ],
+      "insts": [
+        "basspick"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "soca-brass-wave-drums",
+      "file": "soca/brass-wave/Brass-Wave_Drums.mp3",
+      "name": "Brass Wave — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-soca-2",
+      "styleId": "soca",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.783,
+      "sounds": [
+        "soca"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "soca-brass-wave-perc",
+      "file": "soca/brass-wave/Brass-Wave_Perc.mp3",
+      "name": "Brass Wave — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-soca-2",
+      "styleId": "soca",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.464,
+      "sounds": [
+        "soca"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "soca-brass-wave-chords",
+      "file": "soca/brass-wave/Brass-Wave_Chords.mp3",
+      "name": "Brass Wave — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-soca-2",
+      "styleId": "soca",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.462,
+      "sounds": [
+        "socaStab"
+      ],
+      "insts": [
+        "brass"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "soca-brass-wave-bass",
+      "file": "soca/brass-wave/Brass-Wave_Bass.mp3",
+      "name": "Brass Wave — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-soca-2",
+      "styleId": "soca",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.313,
+      "sounds": [
+        "bassPick"
+      ],
+      "insts": [
+        "basspick"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "dancehall-yard-skank-drums",
+      "file": "dancehall/yard-skank/Yard-Skank_Drums.mp3",
+      "name": "Yard Skank — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-dancehall-1",
+      "styleId": "dancehall",
+      "tempo": 98,
+      "bars": 16,
+      "durationSec": 39.43,
+      "peak": 0.875,
+      "sounds": [
+        "dancehall"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "dancehall-yard-skank-chords",
+      "file": "dancehall/yard-skank/Yard-Skank_Chords.mp3",
+      "name": "Yard Skank — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-dancehall-1",
+      "styleId": "dancehall",
+      "tempo": 98,
+      "bars": 16,
+      "durationSec": 39.43,
+      "peak": 0.649,
+      "sounds": [
+        "dancehallStab"
+      ],
+      "insts": [
+        "guitar"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "dancehall-yard-skank-bass",
+      "file": "dancehall/yard-skank/Yard-Skank_Bass.mp3",
+      "name": "Yard Skank — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-dancehall-1",
+      "styleId": "dancehall",
+      "tempo": 98,
+      "bars": 16,
+      "durationSec": 39.43,
+      "peak": 0.395,
+      "sounds": [
+        "bass808"
+      ],
+      "insts": [
+        "bass808"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "dancehall-night-bounce-drums",
+      "file": "dancehall/night-bounce/Night-Bounce_Drums.mp3",
+      "name": "Night Bounce — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-dancehall-2",
+      "styleId": "dancehall",
+      "tempo": 102,
+      "bars": 16,
+      "durationSec": 37.9,
+      "peak": 0.788,
+      "sounds": [
+        "dancehall"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "dancehall-night-bounce-perc",
+      "file": "dancehall/night-bounce/Night-Bounce_Perc.mp3",
+      "name": "Night Bounce — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-dancehall-2",
+      "styleId": "dancehall",
+      "tempo": 102,
+      "bars": 16,
+      "durationSec": 37.9,
+      "peak": 0.409,
+      "sounds": [
+        "dancehall"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "dancehall-night-bounce-lead",
+      "file": "dancehall/night-bounce/Night-Bounce_Lead.mp3",
+      "name": "Night Bounce — Lead",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-dancehall-2",
+      "styleId": "dancehall",
+      "tempo": 102,
+      "bars": 16,
+      "durationSec": 37.9,
+      "peak": 0.466,
+      "sounds": [
+        "cleanGtr"
+      ],
+      "insts": [
+        "cleangtr"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "dancehall-night-bounce-bass",
+      "file": "dancehall/night-bounce/Night-Bounce_Bass.mp3",
+      "name": "Night Bounce — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-dancehall-2",
+      "styleId": "dancehall",
+      "tempo": 102,
+      "bars": 16,
+      "durationSec": 37.9,
+      "peak": 0.397,
+      "sounds": [
+        "bass808"
+      ],
+      "insts": [
+        "bass808"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "kompa-love-song-drums",
+      "file": "kompa/love-song/Love-Song_Drums.mp3",
+      "name": "Love Song — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-kompa-1",
+      "styleId": "kompa",
+      "tempo": 92,
+      "bars": 16,
+      "durationSec": 41.99,
+      "peak": 0.922,
+      "sounds": [
+        "kompa"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "kompa-love-song-perc",
+      "file": "kompa/love-song/Love-Song_Perc.mp3",
+      "name": "Love Song — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-kompa-1",
+      "styleId": "kompa",
+      "tempo": 92,
+      "bars": 16,
+      "durationSec": 41.99,
+      "peak": 0.897,
+      "sounds": [
+        "kompa"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "kompa-love-song-chords",
+      "file": "kompa/love-song/Love-Song_Chords.mp3",
+      "name": "Love Song — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-kompa-1",
+      "styleId": "kompa",
+      "tempo": 92,
+      "bars": 16,
+      "durationSec": 41.99,
+      "peak": 0.803,
+      "sounds": [
+        "kompaPiano"
+      ],
+      "insts": [
+        "piano"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "kompa-love-song-bass",
+      "file": "kompa/love-song/Love-Song_Bass.mp3",
+      "name": "Love Song — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-kompa-1",
+      "styleId": "kompa",
+      "tempo": 92,
+      "bars": 16,
+      "durationSec": 41.99,
+      "peak": 0.332,
+      "sounds": [
+        "kompaBass"
+      ],
+      "insts": [
+        "kompabass"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "kompa-bal-groove-drums",
+      "file": "kompa/bal-groove/Bal-Groove_Drums.mp3",
+      "name": "Bal Groove — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-kompa-2",
+      "styleId": "kompa",
+      "tempo": 96,
+      "bars": 16,
+      "durationSec": 40.25,
+      "peak": 0.966,
+      "sounds": [
+        "kompa"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "kompa-bal-groove-perc",
+      "file": "kompa/bal-groove/Bal-Groove_Perc.mp3",
+      "name": "Bal Groove — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-kompa-2",
+      "styleId": "kompa",
+      "tempo": 96,
+      "bars": 16,
+      "durationSec": 40.25,
+      "peak": 0.417,
+      "sounds": [
+        "kompa"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "kompa-bal-groove-chords",
+      "file": "kompa/bal-groove/Bal-Groove_Chords.mp3",
+      "name": "Bal Groove — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-kompa-2",
+      "styleId": "kompa",
+      "tempo": 96,
+      "bars": 16,
+      "durationSec": 40.25,
+      "peak": 0.881,
+      "sounds": [
+        "kompaOrgan"
+      ],
+      "insts": [
+        "organ"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "kompa-bal-groove-bass",
+      "file": "kompa/bal-groove/Bal-Groove_Bass.mp3",
+      "name": "Bal Groove — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-kompa-2",
+      "styleId": "kompa",
+      "tempo": 96,
+      "bars": 16,
+      "durationSec": 40.25,
+      "peak": 0.332,
+      "sounds": [
+        "kompaBass"
+      ],
+      "insts": [
+        "kompabass"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "reggae-one-drop-sunday-drums",
+      "file": "reggae/one-drop-sunday/One-Drop-Sunday_Drums.mp3",
+      "name": "One Drop Sunday — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-reggae-1",
+      "styleId": "reggae",
+      "tempo": 78,
+      "bars": 16,
+      "durationSec": 49.48,
+      "peak": 0.685,
+      "sounds": [
+        "reggae"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "reggae-one-drop-sunday-chords",
+      "file": "reggae/one-drop-sunday/One-Drop-Sunday_Chords.mp3",
+      "name": "One Drop Sunday — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-reggae-1",
+      "styleId": "reggae",
+      "tempo": 78,
+      "bars": 16,
+      "durationSec": 49.48,
+      "peak": 0.715,
+      "sounds": [
+        "reggaeKeys"
+      ],
+      "insts": [
+        "epiano"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "reggae-one-drop-sunday-bass",
+      "file": "reggae/one-drop-sunday/One-Drop-Sunday_Bass.mp3",
+      "name": "One Drop Sunday — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-reggae-1",
+      "styleId": "reggae",
+      "tempo": 78,
+      "bars": 16,
+      "durationSec": 49.48,
+      "peak": 0.346,
+      "sounds": [
+        "reggaeBass"
+      ],
+      "insts": [
+        "reggaebass"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "reggae-dub-steppers-drums",
+      "file": "reggae/dub-steppers/Dub-Steppers_Drums.mp3",
+      "name": "Dub Steppers — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-reggae-2",
+      "styleId": "reggae",
+      "tempo": 84,
+      "bars": 16,
+      "durationSec": 45.96,
+      "peak": 0.573,
+      "sounds": [
+        "reggae"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "reggae-dub-steppers-perc",
+      "file": "reggae/dub-steppers/Dub-Steppers_Perc.mp3",
+      "name": "Dub Steppers — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-reggae-2",
+      "styleId": "reggae",
+      "tempo": 84,
+      "bars": 16,
+      "durationSec": 45.96,
+      "peak": 0.422,
+      "sounds": [
+        "reggae"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "reggae-dub-steppers-chords",
+      "file": "reggae/dub-steppers/Dub-Steppers_Chords.mp3",
+      "name": "Dub Steppers — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-reggae-2",
+      "styleId": "reggae",
+      "tempo": 84,
+      "bars": 16,
+      "durationSec": 45.96,
+      "peak": 0.523,
+      "sounds": [
+        "reggaeOrgan"
+      ],
+      "insts": [
+        "organrock"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "reggae-dub-steppers-bass",
+      "file": "reggae/dub-steppers/Dub-Steppers_Bass.mp3",
+      "name": "Dub Steppers — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-reggae-2",
+      "styleId": "reggae",
+      "tempo": 84,
+      "bars": 16,
+      "durationSec": 45.96,
+      "peak": 0.346,
+      "sounds": [
+        "reggaeBass"
+      ],
+      "insts": [
+        "reggaebass"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "latin-fuego-cha-cha-drums",
+      "file": "latin/fuego-cha-cha/Fuego-Cha-Cha_Drums.mp3",
+      "name": "Fuego Cha-Cha — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-latin-1",
+      "styleId": "latin",
+      "tempo": 120,
+      "bars": 16,
+      "durationSec": 32.25,
+      "peak": 0.701,
+      "sounds": [
+        "latin"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "latin-fuego-cha-cha-perc",
+      "file": "latin/fuego-cha-cha/Fuego-Cha-Cha_Perc.mp3",
+      "name": "Fuego Cha-Cha — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-latin-1",
+      "styleId": "latin",
+      "tempo": 120,
+      "bars": 16,
+      "durationSec": 32.25,
+      "peak": 0.761,
+      "sounds": [
+        "latin"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "latin-fuego-cha-cha-chords",
+      "file": "latin/fuego-cha-cha/Fuego-Cha-Cha_Chords.mp3",
+      "name": "Fuego Cha-Cha — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-latin-1",
+      "styleId": "latin",
+      "tempo": 120,
+      "bars": 16,
+      "durationSec": 32.25,
+      "peak": 0.569,
+      "sounds": [
+        "organ"
+      ],
+      "insts": [
+        "organ"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "latin-fuego-cha-cha-bass",
+      "file": "latin/fuego-cha-cha/Fuego-Cha-Cha_Bass.mp3",
+      "name": "Fuego Cha-Cha — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-latin-1",
+      "styleId": "latin",
+      "tempo": 120,
+      "bars": 16,
+      "durationSec": 32.25,
+      "peak": 0.313,
+      "sounds": [
+        "bassGtr"
+      ],
+      "insts": [
+        "ebass"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "hiphop-dusty-crates-drums",
+      "file": "hiphop/dusty-crates/Dusty-Crates_Drums.mp3",
+      "name": "Dusty Crates — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-hiphop-1",
+      "styleId": "hiphop",
+      "tempo": 90,
+      "bars": 16,
+      "durationSec": 42.92,
+      "peak": 0.649,
+      "sounds": [
+        "hiphop"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "hiphop-dusty-crates-chords",
+      "file": "hiphop/dusty-crates/Dusty-Crates_Chords.mp3",
+      "name": "Dusty Crates — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-hiphop-1",
+      "styleId": "hiphop",
+      "tempo": 90,
+      "bars": 16,
+      "durationSec": 42.92,
+      "peak": 0.966,
+      "sounds": [
+        "epiano"
+      ],
+      "insts": [
+        "epiano"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "hiphop-dusty-crates-bass",
+      "file": "hiphop/dusty-crates/Dusty-Crates_Bass.mp3",
+      "name": "Dusty Crates — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-hiphop-1",
+      "styleId": "hiphop",
+      "tempo": 90,
+      "bars": 16,
+      "durationSec": 42.92,
+      "peak": 0.379,
+      "sounds": [
+        "bass808"
+      ],
+      "insts": [
+        "bass808"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "rap-block-talk-drums",
+      "file": "rap/block-talk/Block-Talk_Drums.mp3",
+      "name": "Block Talk — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-rap-1",
+      "styleId": "rap",
+      "tempo": 90,
+      "bars": 16,
+      "durationSec": 42.92,
+      "peak": 0.851,
+      "sounds": [
+        "rap"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "rap-block-talk-perc",
+      "file": "rap/block-talk/Block-Talk_Perc.mp3",
+      "name": "Block Talk — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-rap-1",
+      "styleId": "rap",
+      "tempo": 90,
+      "bars": 16,
+      "durationSec": 42.92,
+      "peak": 0.559,
+      "sounds": [
+        "rap"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "rap-block-talk-chords",
+      "file": "rap/block-talk/Block-Talk_Chords.mp3",
+      "name": "Block Talk — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-rap-1",
+      "styleId": "rap",
+      "tempo": 90,
+      "bars": 16,
+      "durationSec": 42.92,
+      "peak": 0.705,
+      "sounds": [
+        "piano"
+      ],
+      "insts": [
+        "piano"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "rap-block-talk-bass",
+      "file": "rap/block-talk/Block-Talk_Bass.mp3",
+      "name": "Block Talk — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-rap-1",
+      "styleId": "rap",
+      "tempo": 90,
+      "bars": 16,
+      "durationSec": 42.92,
+      "peak": 0.337,
+      "sounds": [
+        "bass808"
+      ],
+      "insts": [
+        "bass808"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "trap-night-lights-drums",
+      "file": "trap/night-lights/Night-Lights_Drums.mp3",
+      "name": "Night Lights — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-trap-1",
+      "styleId": "trap",
+      "tempo": 140,
+      "bars": 32,
+      "durationSec": 55.11,
+      "peak": 0.753,
+      "sounds": [
+        "trap"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "trap-night-lights-chords",
+      "file": "trap/night-lights/Night-Lights_Chords.mp3",
+      "name": "Night Lights — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-trap-1",
+      "styleId": "trap",
+      "tempo": 140,
+      "bars": 32,
+      "durationSec": 55.11,
+      "peak": 0.596,
+      "sounds": [
+        "piano"
+      ],
+      "insts": [
+        "piano"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "trap-night-lights-bass",
+      "file": "trap/night-lights/Night-Lights_Bass.mp3",
+      "name": "Night Lights — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-trap-1",
+      "styleId": "trap",
+      "tempo": 140,
+      "bars": 32,
+      "durationSec": 55.11,
+      "peak": 0.408,
+      "sounds": [
+        "bass808"
+      ],
+      "insts": [
+        "bass808"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "drill-cold-slide-drums",
+      "file": "drill/cold-slide/Cold-Slide_Drums.mp3",
+      "name": "Cold Slide — Drums",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-drill-1",
+      "styleId": "drill",
+      "tempo": 140,
+      "bars": 32,
+      "durationSec": 55.11,
+      "peak": 0.66,
+      "sounds": [
+        "drill"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "drill-cold-slide-chords",
+      "file": "drill/cold-slide/Cold-Slide_Chords.mp3",
+      "name": "Cold Slide — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-drill-1",
+      "styleId": "drill",
+      "tempo": 140,
+      "bars": 32,
+      "durationSec": 55.11,
+      "peak": 0.57,
+      "sounds": [
+        "piano"
+      ],
+      "insts": [
+        "piano"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "drill-cold-slide-bass",
+      "file": "drill/cold-slide/Cold-Slide_Bass.mp3",
+      "name": "Cold Slide — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": "p-drill-1",
+      "styleId": "drill",
+      "tempo": 140,
+      "bars": 32,
+      "durationSec": 55.11,
+      "peak": 0.7,
+      "sounds": [
+        "drill808"
+      ],
+      "insts": [
+        "drill808"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "carnival-j-ouvert-street-perc",
+      "file": "carnival/j-ouvert-street/J-Ouvert-Street_Perc.mp3",
+      "name": "J'Ouvert Street — Perc",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": null,
+      "styleId": "carnival",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.873,
+      "sounds": [
+        "carnival"
+      ],
+      "insts": [
+        null
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "carnival-j-ouvert-street-chords",
+      "file": "carnival/j-ouvert-street/J-Ouvert-Street_Chords.mp3",
+      "name": "J'Ouvert Street — Chords",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": null,
+      "styleId": "carnival",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.821,
+      "sounds": [
+        "steelpan"
+      ],
+      "insts": [
+        "steelpan"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "carnival-j-ouvert-street-lead",
+      "file": "carnival/j-ouvert-street/J-Ouvert-Street_Lead.mp3",
+      "name": "J'Ouvert Street — Lead",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": null,
+      "styleId": "carnival",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.259,
+      "sounds": [
+        "conch"
+      ],
+      "insts": [
+        "conch"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    },
+    {
+      "id": "carnival-j-ouvert-street-bass",
+      "file": "carnival/j-ouvert-street/J-Ouvert-Street_Bass.mp3",
+      "name": "J'Ouvert Street — Bass",
+      "source": "IPB Original",
+      "license": "IPB Original (licence-free, no attribution required, any use including redistribution)",
+      "presetId": null,
+      "styleId": "carnival",
+      "tempo": 160,
+      "bars": 32,
+      "durationSec": 48.25,
+      "peak": 0.374,
+      "sounds": [
+        "bassPick"
+      ],
+      "insts": [
+        "basspick"
+      ],
+      "note": "Rendered offline from the Gravy Beats engine using only CC0 / public-domain instrument samples (FreePats Upright KW, FM Piano #1, Drawbar / Percussive / Rock organ, New Age pad; Freesound 330410 harmonium; VSCO 2 strings and brass; already-vendored CC0 drums, bass, guitars, steelpan and conch). No Salamander, FluidR3, or other credit-required (CC-BY) instruments. Original arrangement, not a third-party stem pack."
+    }
+  ]
+}

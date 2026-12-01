@@ -1,0 +1,233 @@
+Gravy Beats instrument samples - credits and licenses
+
+Sources and licenses
+
+| Source | Author | License | Used for |
+| Salamander Grand Piano V3 | Alexander Holm | CC-BY 3.0 | Archived only (samples/legacy-ccby/piano/) so older projects still play. Not in the picker from gb34. |
+| FluidR3_GM soundfont (MIDI.js rendering by gleitz/midi-js-soundfonts) | Frank Wen and contributors | CC-BY 3.0 (gleitz) / MIT (original) | Archived only (samples/legacy-ccby/{epiano,organ,harmonium,strings,brass,pad}/) so older projects still play. Not in the picker from gb34. |
+| FreePats Upright Piano KW | Roberto / Gonzalo, recorded at Inma Martínez de Miguel's living-room Kawai | CC0 1.0 | Piano, Kompa Piano (new picks from gb34) |
+| FreePats FM Synthesized Piano #1 | Roberto (FreePats), recorded from Hexter (DX7 E. Piano 1 model) | CC0 1.0 | E-Piano (FM), Reggae Keys (FM) |
+| FreePats Drawbar / Percussive / Rock Organ Emulation | Roberto and Strix SoundFont Team, recorded from setBfree | CC0 1.0 | Organ (drawbar), Kompa Organ (drawbar), Guyana Organ (percussive), Reggae Organ (rock) |
+| Freesound 330410 "Harmonium Samples – All Keys and Drones" | donyaquick, recorded at Yale Euterpea Studio | CC0 1.0 | Chutney Harmonium (sliced from the public HQ preview) |
+| VSCO 2 CE violin, viola and cello sections (sustains) | Versilian Studios | CC0 1.0 | Strings (layered section patch) |
+| VSCO 2 CE trumpet and trombone (staccato + sustain) | Versilian Studios | CC0 1.0 | Soca Stabs (layered staccato), Horns (layered sustain) |
+| FreePats Synth Pad (New Age, GM #89) | Roberto (FreePats), recorded from ZynAddSubFX / Yoshimi | CC0 1.0 | Pad (synth) |
+| VSCO 2 Community Edition | Versilian Studios | CC0 1.0 | Chutney strings (violin spiccato) |
+| VCSL — Versilian Community Sample Library | Versilian Studios | CC0 1.0 | Snares, rims, claps, toms, hats, cymbals, brake-drum iron, frame drums, darbuka, triangle, rope snare, shakers, cowbells (high and low bell, open and muted, soft and hard velocity layers), conga, bongo, woodblock |
+| Sonic Pi built-in samples (from Freesound) | Sam Aaron / Freesound contributors | CC0 1.0 | Kicks (acoustic, live, punch, deep, fat, 808), tight and dub snares, pedal hat |
+
+| FreePats Finger Bass YR | Andrea Biasior (Yamaha RBX bass guitar) | CC0 1.0 | Bass, Kompa Bass, Reggae Bass, Bass Gtr |
+| FreePats FSBS Electric Guitar Distorted #1 | FreePats (real Fender guitar, DI through an amp/effects rack) | CC0 1.0 | Rock Gtr (soft + hard layers) |
+| FreePats FSBS Electric Guitar Clean #1 (bridge, small) | FreePats | CC0 1.0 | Clean Gtr, Dancehall Skank |
+| FreePats Spanish Classical Guitar | Roberto (FreePats) | CC0 1.0 | Nylon Gtr |
+| 052 Florestan Ahh Choir (SF2) | Nando Florestan | Public domain (as listed by Musical Artifacts #388 and Polyphone) | Choir |
+| "ooh-aha.wav" (Freesound #419161) | ellenmentor (her own voice, 12 layered female voices) | CC0 1.0 (licence verified on https://freesound.org/people/ellenmentor/sounds/419161/ — creativecommons.org/publicdomain/zero/1.0) | Ooh-Aha (female) — from Freesound's public HQ preview of that sound, level −3.5 dB, 128 kbps |
+| Freesound "Percussion Samples" pack 28352 | Sassaby | CC0 1.0 | Timbales (high, low, high rimshot), mambo bell (body, mouth), cha-cha bell |
+| VCSL Conga / Quinto / Tumba / Bongos | Versilian Studios | CC0 1.0 | Congas (open, muted), quinto, tumba, bongos hi/lo (soft + hard) |
+| Sonic Pi built-in samples | Freesound contributors | CC0 1.0 | Hip-hop / rap / trap / drill kicks, snares, hats, snaps, bell, tick |
+| 808 basses | made by tools/build_expansion.py (synthesised, no third-party audio) | n/a | 808 (keys), Slide 808, 808 pads |
+
+Salamander and VSCO files were copied from the suite's own free library (same licenses).
+The build script is `tools/build_samples.py`.
+
+
+CC-BY 3.0: https://creativecommons.org/licenses/by/3.0/
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+MIT: https://opensource.org/licenses/MIT
+Cowbells: VCSL Idiophones/Struck Idiophones/Cowbells (Cowbell1 = high, Cowbell2 = low; Normal and Muted strokes; v2 soft and v3 hard layers), CC0 1.0, no credit required.
+Changes: trimmed, peak normalized, looped (crossfaded) for sustained instruments, converted to mono MP3.
+Expansion (Nov 2026): built by tools/build_expansion.py. Choir zones keep the SF2's own loop points (unrolled, then crossfade-looped) and fine-tune.
+Florestan Ahh Choir: https://musical-artifacts.com/artifacts/388 and https://www.polyphone.io/en/soundfonts/vocals/221-052-florestan-ahh-choir (both list it as public domain).
+Sassaby timbales: https://freesound.org/people/Sassaby/packs/28352/ (sounds 533095, 533094, 533089, 533091, 533090, 533092; CC0).
+Session drum kit (gb14, reggae one-drop first): Virtuosity Drums by studiorack, drummer Austin McMahon on the house kit at Virtuosity Musical Instruments, Boston, recorded live in the room with six mic positions. https://github.com/studiorack/virtuosity-drums (LICENSE: CC0 1.0 Universal, no credit required). Built by tools/build_session_kit.py: each hit = close mic + overheads + room mic of the same take mixed to mono (room ambience kept), velocity layers + round-robins kept, trimmed, peak normalized, mono MP3 96 kbps (files drums/vd-*.mp3). Only the kit pieces are used (not the "perc" folder).
+
+gb22 vocal instruments (CC0 1.0 / Public Domain) — November 2026
+----------------------------------------------------------------
+All new vocal instruments below are CC0 1.0 or Public Domain (Emmanuel's 2026-11-17 rule).
+Attribution is not legally required; makers are credited gratefully. Staging notes and
+full source URLs: /workspace/vocal-samples-staging/CREDITS.txt (not shipped in the app).
+Files live under samples/{legatoah,synthchoir,crowdahh,crowdooh,crowdmmm,howlong*,humfs,humam,smoothvox,choirs*,soulhold,choralchord,orksvowels}/.
+
+| Instrument | Author / source | License | Used for |
+| Chromatic legato “ah” (C3–Bb4, 23 notes) | Public-domain / CC0 legato ah set (staged as legato-ah-*.mp3) | CC0 1.0 / Public Domain | Legato Ah (Classical) |
+| FreePats Synth Pad Choir (C/F# 2–7) | FreePats — https://freepats.zenvoid.org/Synthesizer/synth-pad.html and github.com/freepats/synth-pad-choir | CC0 1.0 | Synth Choir Pad (Electronic) |
+| GameSoundCon 2024 Walla choir vowels (ahh / ooh / mmm, near concert F) | Shane Vincent / ShangusBurger — Freesound pack 42098 | CC0 1.0 | Crowd Ahh / Ooh / Mmm (Classical) |
+| How Long Choir (Bm, 80 BPM) full mix + 8 stems | f-r-a-g-i-l-e on Freesound | CC0 1.0 | How Long Choir and High/Mid/Low stems (Pop) |
+| Humming F#m and Am | xkeril on Freesound | CC0 1.0 | Humming F#m / Am (Electronic) |
+| Smooth Vox 1 | Hajisounds on Freesound | CC0 1.0 | Smooth Vox (Electronic) |
+| Choir Voices Soundscapes 2 (01, 05, 10) | Signature Sounds on Freesound (#872320, #872324, #872329) | CC0 1.0 | Choir Soundscape 1 / 5 / 10 (Electronic) |
+| Held soul vocal line | Ehved — “female singing sacrifice” on Freesound | CC0 1.0 | Soul Hold (R&B) |
+| Choral chord with breaths | blackbar on Freesound | CC0 1.0 | Choral Chord (Classical) |
+| Merry Orks sung vowels (ah, eh, ih, oh, oo, uh) | Merry Orks (clean vowels only; explicit phrases were not bundled) | CC0 1.0 | Merry Orks Vowels (Rock) |
+
+Backup Vocals remains removed (gb21). These are playable key instruments for the on-screen keys and the Donner DMK-25 Pro.
+
+gb24 orchestral instruments and bouyon kit (November 2026)
+----------------------------------------------------------
+New pitched instruments are multi-sampled from VSCO 2 Community Edition,
+Versilian Studios / Sam Gossner, licensed CC0 1.0 Universal (no attribution
+required). Licence texts:
+  https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE
+  https://creativecommons.org/publicdomain/zero/1.0/
+  Product page: https://versilian-studios.com/vsco-community/
+
+| Instrument | Articulation used | Source path in VSCO 2 CE |
+| Violin | Violin Section sustain vibrato | Strings/Violin Section |
+| Viola | Viola Section sustain vibrato | Strings/Viola Section |
+| Cello | Cello Section sustain vibrato | Strings/Cello Section |
+| Harp | KS Harp (mf) | Strings/Harp |
+| Double Bass | Solo Contrabass sustain vibrato (arco) | Strings/Solo Contrabass/SusVib |
+| Trumpet | Trumpet sustain | Brass/Trumpet |
+| Trombone | Tenor Trombone sustain | Brass/Tenor Trombone/sus |
+| Flute | Flute sustain vibrato | Woodwinds/Flute |
+| Clarinet | Clarinet long sustain | Woodwinds/Clarinet |
+| Oboe | Oboe vibrato | Woodwinds/Oboe/Vib |
+| Bassoon | Bassoon vibrato, with sustain to fill gaps | Woodwinds/Bassoon |
+| Timpani | Hit v3, SFZ keycenters 42/46/49/52/54 | Percussion/Timpani |
+| Orchestral Snare | Hit, tap and roll | Percussion/Snare2-* |
+| Cymbals | Crash, short crash, suspended hit, bell, stick | Percussion/cymbal-* and susCymb1-* |
+| Cowbell | Already-vendored VCSL cowbells (CC0 1.0), now also a keys instrument | samples/drums/cowbell-*.mp3 |
+
+Church bells were not added: no verified CC0/public-domain set of real,
+isolated, multi-sampled church tower bells with enough key zones was found.
+VSCO/VCSL tubular bells are orchestral chimes, not church bells. Freesound
+church-bell packs checked were CC-BY (for example Garuda1982 pack 41055,
+https://creativecommons.org/licenses/by/4.0/), single-note field recordings,
+or synthesised tones, so they were rejected.
+
+gb24 / gb26 bouyon kit and keys (original synthesis + retrimmed VCSL)
+--------------------------------------------------------------------
+The Wood bouyon 2025 reference beat is copyrighted and was used only as a
+listening/analysis target (160 BPM, E; machine drums; organ/stabs/hook lead/
+synth bass). None of its audio or slices is bundled in the app.
+
+| Hit / sound | How it was made | Licence |
+| by-kick, by-clap, by-snare (clap alias), by-woodclick, by-rim, by-hat, by-hat-open, by-shaker | Original synthesis in tools/build_bouyon_kit.py, retuned to the reference spectra | n/a (made for this app) |
+| by-tanbou-lo / hi / slap | Retrimmed VCSL tumba, conga and quinto already in the app (secondary traditional option) | CC0 1.0 |
+| by-iron, by-woodblock, by-chakchak | Retrimmed VCSL brake drum, woodblock and small shaker already in the app | CC0 1.0 |
+| Cowbells on the bouyon pads | Unchanged VCSL cowbells | CC0 1.0 |
+| bouyonLead, bouyonStab, bouyonBass, bouyonOrgan | Original Web Audio synthesis in audio.js (other styles' synths were left unchanged) | n/a |
+
+The previous bouyon kit mapping is kept as kit id "bouyon-legacy".
+The earlier synthesised ti-bwa hit was removed; pad 44 is the machine wood click.
+
+gb30 carnival instruments, steelpan, and bass family
+----------------------------------------------------
+
+Added (real recordings, fully licence-free):
+
+| Instrument | Source | Licence | Licence / source URL |
+| Conch (Lambi) keys + pad | Ohrwurm "Snailhorn" (Freesound 64830). Keys zone: 1.40–6.90s (~F#4). Pad blast: 31.20–33.70s. Real blown spiral shell horn. | CC0 1.0 | https://freesound.org/people/Ohrwurm/sounds/64830/  http://creativecommons.org/publicdomain/zero/1.0/ |
+| Steelpan | jlearman.SteelDrum — real Trinidad oil-drum pan, notes C4–B5 (jsdb layer 3 then SteelDrum layer 4) | Unlicense (public domain) | https://github.com/sfzinstruments/jlearman.SteelDrum/blob/main/LICENSE  http://unlicense.org |
+| Upright Bass (pizz) | VSCO 2 CE Solo Contrabass Pizz (real pizzicato double bass) | CC0 1.0 | https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE  https://creativecommons.org/publicdomain/zero/1.0/ |
+| Cello Pizzicato | VSCO 2 CE Cello Section pizzT (real ensemble pizzicato) | CC0 1.0 | https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE  https://creativecommons.org/publicdomain/zero/1.0/ |
+| Bass Gtr (picked) | FreePats Picked Bass YR — Andrea Biasior, real Yamaha RBX electric bass, pick articulation, E1–E2 | CC0 1.0 | https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html  https://github.com/freepats/electric-bass-YR/blob/master/LICENSE.txt  https://creativecommons.org/publicdomain/zero/1.0/ |
+
+Already in the app (not re-sourced for this build):
+
+| Instrument | What it is | Licence |
+| Double Bass (arco) | VSCO 2 CE Solo Contrabass SusVib, already in Orchestral strings | CC0 1.0 |
+| Bass Gtr | FreePats Finger Bass YR — Andrea Biasior, real Yamaha RBX electric bass, fingered (not synthesised). Now grouped under Bass in the keys picker. | CC0 1.0, same FreePats URLs as above |
+| Bass / Kompa Bass / Reggae Bass | Replaced in gb32: FluidR3 finger bass (CC-BY 3.0) removed. These sounds now use FreePats Finger Bass YR (Andrea Biasior, Yamaha RBX, CC0 1.0), voiced per style. Sound IDs are unchanged. | CC0 1.0 |
+| 808 / Slide 808 | Synthesised in the build script (an 808 is a synth) | n/a |
+
+Not added:
+
+| Instrument | Why |
+| Fretless bass | No verified CC0/public-domain/no-attribution multi-sample set of a real fretless bass guitar was found. FreePats Clean Electric Bass is a fretted Yamaha RBX (finger and pick only). Using the fingered samples as "fretless" would be a fake, so nothing was added. |
+| Slap bass | No verified CC0 isolated chromatic multi-sample set of slap/pop hits was found. CC0 Freesound hits were musical riffs (for example CVLTIV8R slap riffs), not playable note maps, so they were rejected. |
+| Lapo kabwit | No isolated recording verified as a Dominican lapo kabwit drum under CC0 / public domain / no-attribution any-use. Freesound CC0 "goatskin" hits checked were a Middle-Eastern doumbek (wordburst 176012) and a Brazilian alfaia (Sassaby 509528), not Dominican carnival drums. Existing kabwit-lo/hi in the app are VCSL frame drums (already labelled as stand-ins in SOUNDS.md) and were not relabelled. |
+| Tanbou bélé | No isolated CC0/PD recording of a Dominican tanbou bélé was found. Wikimedia "bele" hits were place-name speech, not the drum. Archive.org hits were Haitian or commercial LPs, not isolated licence-free Dominican drum hits. VCSL tumba/conga/quinto were not relabelled as bélé. |
+| Tanbou lèlè | No isolated CC0/PD recording of a tanbou lèlè (chanté mas shoulder drum) was found. Nothing was substituted. |
+| Tanbou twavay | No isolated CC0/PD recording of a tanbou twavay (beaded work drum) was found. Nothing was substituted. |
+
+The Dominica carnival kit uses only accurately named percussion already in the library (iron, chakchak, woodblock, shaker, cowbells) plus the new conch pad. It does not contain fake kabwit, bélé, lèlè or twavay drums.
+
+gb32 FluidR3 bass and clean-guitar replacement
+----------------------------------------------
+The FluidR3_GM finger-bass and clean-electric-guitar samples (CC-BY 3.0 via
+gleitz/midi-js-soundfonts) were removed from the bundle.
+
+| Sound IDs (unchanged) | Inst id | New source | Licence | Licence / source URL |
+| Bass, Kompa Bass, Reggae Bass | bass, kompabass, reggaebass (same FreePats finger files under samples/bass/; style voicing in INST_OPTS) | FreePats Finger Bass YR, Andrea Biasior, real Yamaha RBX, finger articulation, notes E1–D#2 | CC0 1.0 | https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html  https://github.com/freepats/electric-bass-YR/blob/master/LICENSE.txt  https://creativecommons.org/publicdomain/zero/1.0/ |
+| Dancehall Skank | guitar (reuses samples/cleangtr/) | FreePats FSBS Electric Guitar Clean #1 (already vendored as Clean Gtr) | CC0 1.0 | See FreePats FSBS credit above |
+
+Deleted files: samples/bass/{40,43,46,49,52,55,58,61,64}.mp3 (FluidR3 high-range finger bass) and samples/guitar/*.mp3 (FluidR3 clean guitar). New bass zones are samples/bass/28.mp3–39.mp3 from the CC0 finger pack.
+
+
+
+gb34 CC0 swap of the remaining CC-BY piano / keys / ensemble sounds
+-------------------------------------------------------------------
+New picker sounds use only CC0 recordings (or honest synth captures where no
+real CC0 instrument exists). The previous Salamander and FluidR3 files stay
+in samples/legacy-ccby/ and are hidden from pickers. Older saved projects are
+remapped on load (sampleGen < 34) so they still play the archived audio.
+Attribution for those archived files is kept because they remain in the bundle.
+
+| Sound IDs (unchanged in the picker) | Inst | New source | Licence | Source URL |
+| Piano, Kompa Piano | piano | FreePats Upright Piano KW — real Kawai upright in a living room, 38 notes A0–C8 (vH, vL where vH is missing). VCSL Yamaha upright was considered first but is only sampled on C and G, too sparse to play realistically, so KW was used. | CC0 1.0 | https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html  https://github.com/freepats/upright-piano-KW/blob/master/LICENSE  https://creativecommons.org/publicdomain/zero/1.0/ |
+| E-Piano, Reggae Keys | epiano | FreePats FM Piano #1, Hexter capture of the DX7 "E. Piano 1" patch, 12 notes. No redistributable CC0 real Rhodes exists; the label is "E-Piano (FM)" / "Keys (FM)". | CC0 1.0 | https://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html  https://github.com/freepats/fm-piano1  https://creativecommons.org/publicdomain/zero/1.0/ |
+| Organ, Kompa Organ | organ | FreePats Drawbar Organ Emulation, recorded from setBfree (a Hammond emulator), 16 notes, looped. Not a recording of a real Hammond — none can be bundled under a free licence. Label: "Organ (drawbar)". | CC0 1.0 | https://freepats.zenvoid.org/Organ/electric-organ.html  https://creativecommons.org/publicdomain/zero/1.0/ |
+| Guyana Organ | organperc | FreePats Percussive Organ Emulation (setBfree), Strix SoundFont Team. Label: "Organ (percussive)". | CC0 1.0 | same organ page |
+| Reggae Organ | organrock | FreePats Rock Organ Emulation (setBfree), Strix SoundFont Team. Label: "Organ (rock)". | CC0 1.0 | same organ page |
+| Chutney Harmonium | harmonium | Freesound 330410 by donyaquick, real studio harmonium, all keys C3–D6 sliced from the public HQ preview (same CC0 performance as the original WAV). Licence verified on the Freesound page (creativecommons.org/publicdomain/zero/1.0/). | CC0 1.0 | https://freesound.org/people/donyaquick/sounds/330410/ |
+| Strings | strings | Already-vendored VSCO 2 CE violin + viola + cello section sustains, layered into one patch, looped. Real sections, not a single recorded ensemble. | CC0 1.0 | https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE  https://creativecommons.org/publicdomain/zero/1.0/ |
+| Soca Stabs | brass | VSCO 2 CE trumpet and trombone staccato, layered (real solo players stacked, not a horn section recorded together). | CC0 1.0 | same VSCO licence |
+| Horns | horns | VSCO 2 CE trumpet and trombone sustains, layered and looped. | CC0 1.0 | same VSCO licence |
+| Pad | pad | FreePats New Age synth pad (GM 89), recorded from ZynAddSubFX / Yoshimi. Pads are synths; label is "Pad (synth)". | CC0 1.0 | https://freepats.zenvoid.org/Synthesizer/synth-pad.html  https://github.com/freepats/new-age  https://creativecommons.org/publicdomain/zero/1.0/ |
+
+Archived (hidden) sound IDs: pianoLegacy, kompaPianoLegacy, epianoLegacy,
+reggaeKeysLegacy, organLegacy, guyanaOrganLegacy, kompaOrganLegacy,
+reggaeOrganLegacy, harmoniumLegacy, stringsLegacy, socaStabLegacy,
+hornsLegacy, padLegacy. Built by tools/build_cc0_swap.py.
+
+
+gb36 original bouyon loops (drums, chords, bass, lead)
+-----------------------------------------------------
+Four original 8-bar loops at 160 BPM, E minor, rendered with this app's own
+licence-free sounds. They are playable as keys (in every style's picker,
+group "Bouyon loops") and as four extra pads on the Bouyon style. The
+combined all-four mix and the preview file used for ear approval are not
+in the app. These are not the 2025 Wood bouyon stems and do not copy that
+recording's audio or melody.
+
+| Sound ID | Inst | What it is | Licence | Source |
+| bouyonDrumKey — "Bouyon Drums (machine kit)" | bydrums | Machine bouyon kit groove (synth kick/hat/clap already in the bouyon kit, plus the kit's iron/chakchak/tanbou pads). Labelled as a machine kit, not as Dominican folk drums. | App original, built from already-credited kit samples | gravy-beats/samples/drums/by-*.mp3 (see earlier kit credits) |
+| bouyonChordKey — "Bouyon Chords (organ)" | bychords | Chord vamp played on the FreePats percussive / drawbar organ (setBfree). Not a real Hammond. | CC0 organ samples already in the app | FreePats electric-organ page (see gb34) |
+| bouyonBassKey — "Bouyon Bass (bass guitar)" | bybasslp | Bass line played on the FreePats Finger / Picked Bass YR, a real Yamaha RBX. | CC0 1.0, already vendored | https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html |
+| bouyonLeadKey — "Bouyon Lead (organ)" | byleadlp | Lead hook played on the FreePats rock / drawbar organ (setBfree). Not a real Hammond. | CC0 organ samples already in the app | FreePats electric-organ page (see gb34) |
+
+Files: samples/bydrums/60.mp3, samples/bychords/60.mp3, samples/bybasslp/60.mp3,
+samples/byleadlp/60.mp3. Playback is fixed-rate so any key or pad triggers the
+loop at the recorded 160 BPM pitch and tempo.
+
+gb38 horror church bells and suspense (real recordings)
+--------------------------------------------------
+Added as keys in every style (group "Horror") and as six extra pads on every
+style (notes 100–105). All sources are CC0 1.0 / already-vendored CC0
+recordings. Nothing here is a synth, beep, or cartoon effect. Labels name
+the real instrument or the real recording.
+
+| Sound ID | Inst | What it is | Licence | Source URL |
+| churchBells — "Church Bells (Dark Toll)" | chbells | Real recording of a very large bell being struck (Freesound 73678, daytripper "TollBell.wav"). Two zones: natural pitch (A4) and the same strike pitched down one octave (A3) so low keys stay close to a real large-bell decay. Long, dark, loud toll with natural ring — not a synth or handbell. | CC0 1.0 | https://freesound.org/people/daytripper/sounds/73678/  https://creativecommons.org/publicdomain/zero/1.0/ |
+| celloDrone — "Cello Drone" | cdrone | Low drone rendered from the already-vendored VSCO 2 CE solo cello sustains (C1 + G1), looped. Real cello, not a synth pad. | CC0 1.0 (already vendored) | https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE  https://creativecommons.org/publicdomain/zero/1.0/ |
+| pianoHit — "Low Piano Hit" | phit | Low octave slam (A0 + A1, with a softer C1) rendered from the already-vendored FreePats Upright Piano KW (real Kawai upright). | CC0 1.0 (already vendored) | https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html  https://github.com/freepats/upright-piano-KW/blob/master/LICENSE  https://creativecommons.org/publicdomain/zero/1.0/ |
+| bowedMetal — "Bowed Metal (cymbal)" | hbowed | Real suspended cymbal bowed with a double-bass bow (Freesound 532741, benjohansen). The rising swell in the recording is used as the horror riser. Not a synth riser. | CC0 1.0 | https://freesound.org/people/benjohansen/sounds/532741/  https://creativecommons.org/publicdomain/zero/1.0/ |
+| heartbeat — "Heartbeat (recorded)" | hheart | Real human heartbeat recorded with a Zoom H4N Pro (Freesound 571204, SamuelGremaud). Played at the recorded speed from any key. | CC0 1.0 | https://freesound.org/people/SamuelGremaud/sounds/571204/  https://creativecommons.org/publicdomain/zero/1.0/ |
+| stringHit — "Low String Hit (cello pizz)" | hsting | Short low stinger rendered from the already-vendored VSCO 2 CE cello section pizzicato (C1 + G1). Real pizzicato, not a synth hit. | CC0 1.0 (already vendored) | https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE  https://creativecommons.org/publicdomain/zero/1.0/ |
+
+Files: samples/chbells/{57,69}.mp3, samples/cdrone/24.mp3, samples/phit/21.mp3,
+samples/hbowed/60.mp3, samples/hheart/60.mp3, samples/hsting/24.mp3.
+Built by tools/build_horror.py. Freesound files were taken from the public
+HQ preview of the same CC0 performance (same practice as the gb34 harmonium).
+
+Considered and not used:
+- Freesound 219047 JarredGibb "Church Clock Strikes 1" (CC0) — a short, brighter
+  clock strike, not a dark tower toll.
+- Freesound 578544 nomiqbomi "Church Bell 2" (CC0) — short, lower-quality MP3.
+- Freesound 553299 donStevo "Death Knell" (CC0) — many overlapping churchyard
+  strikes, not clean isolated tolls.
+- Freesound 511546 polymorpheva Cologne Cathedral bells (CC0) — a two-minute
+  peal, not isolated playable strikes.
+- Freesound 250846 LookIMadeAThing "heartbeat" (CC0) — made from kick and snare
+  samples, not a real heartbeat, so it was rejected.

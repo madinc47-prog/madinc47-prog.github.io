@@ -1,0 +1,869 @@
+{
+  "v": 1,
+  "generated": "2026-11-30T23:28:31.497Z",
+  "sets": [
+    {
+      "id": "p-classic-1",
+      "name": "Sunday Keys",
+      "styleId": "classic",
+      "styleName": "Classic",
+      "tempo": 92,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "classic/sunday-keys/Sunday-Keys_Drums.mp3",
+          "download": "Sunday-Keys_Drums.mp3",
+          "durationSec": 41.99
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "classic/sunday-keys/Sunday-Keys_Chords.mp3",
+          "download": "Sunday-Keys_Chords.mp3",
+          "durationSec": 41.99
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "classic/sunday-keys/Sunday-Keys_Bass.mp3",
+          "download": "Sunday-Keys_Bass.mp3",
+          "durationSec": 41.99
+        }
+      ]
+    },
+    {
+      "id": "p-classic-2",
+      "name": "Night Drive",
+      "styleId": "classic",
+      "styleName": "Classic",
+      "tempo": 108,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "classic/night-drive/Night-Drive_Drums.mp3",
+          "download": "Night-Drive_Drums.mp3",
+          "durationSec": 35.81
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "classic/night-drive/Night-Drive_Chords.mp3",
+          "download": "Night-Drive_Chords.mp3",
+          "durationSec": 35.81
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "classic/night-drive/Night-Drive_Bass.mp3",
+          "download": "Night-Drive_Bass.mp3",
+          "durationSec": 35.81
+        }
+      ]
+    },
+    {
+      "id": "p-bouyon-1",
+      "name": "Jump-Up Morning",
+      "styleId": "bouyon",
+      "styleName": "Bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "bouyon/jump-up-morning/Jump-Up-Morning_Drums.mp3",
+          "download": "Jump-Up-Morning_Drums.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "bouyon/jump-up-morning/Jump-Up-Morning_Perc.mp3",
+          "download": "Jump-Up-Morning_Perc.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "bouyon/jump-up-morning/Jump-Up-Morning_Chords.mp3",
+          "download": "Jump-Up-Morning_Chords.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "bouyon/jump-up-morning/Jump-Up-Morning_Bass.mp3",
+          "download": "Jump-Up-Morning_Bass.mp3",
+          "durationSec": 48.25
+        }
+      ]
+    },
+    {
+      "id": "p-bouyon-2",
+      "name": "Hook Run",
+      "styleId": "bouyon",
+      "styleName": "Bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "bouyon/hook-run/Hook-Run_Drums.mp3",
+          "download": "Hook-Run_Drums.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "bouyon/hook-run/Hook-Run_Perc.mp3",
+          "download": "Hook-Run_Perc.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "lead",
+          "name": "Lead",
+          "file": "bouyon/hook-run/Hook-Run_Lead.mp3",
+          "download": "Hook-Run_Lead.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "bouyon/hook-run/Hook-Run_Bass.mp3",
+          "download": "Hook-Run_Bass.mp3",
+          "durationSec": 48.25
+        }
+      ]
+    },
+    {
+      "id": "p-bouyon-3",
+      "name": "Tanbou Street",
+      "styleId": "bouyon",
+      "styleName": "Bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "bouyon/tanbou-street/Tanbou-Street_Drums.mp3",
+          "download": "Tanbou-Street_Drums.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "bouyon/tanbou-street/Tanbou-Street_Perc.mp3",
+          "download": "Tanbou-Street_Perc.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "bouyon/tanbou-street/Tanbou-Street_Chords.mp3",
+          "download": "Tanbou-Street_Chords.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "bouyon/tanbou-street/Tanbou-Street_Bass.mp3",
+          "download": "Tanbou-Street_Bass.mp3",
+          "durationSec": 48.25
+        }
+      ]
+    },
+    {
+      "id": "p-bouyon-4",
+      "name": "Pickup Roll",
+      "styleId": "bouyon",
+      "styleName": "Bouyon",
+      "tempo": 160,
+      "bars": 32,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "bouyon/pickup-roll/Pickup-Roll_Drums.mp3",
+          "download": "Pickup-Roll_Drums.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "bouyon/pickup-roll/Pickup-Roll_Perc.mp3",
+          "download": "Pickup-Roll_Perc.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "lead",
+          "name": "Lead",
+          "file": "bouyon/pickup-roll/Pickup-Roll_Lead.mp3",
+          "download": "Pickup-Roll_Lead.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "bouyon/pickup-roll/Pickup-Roll_Bass.mp3",
+          "download": "Pickup-Roll_Bass.mp3",
+          "durationSec": 48.25
+        }
+      ]
+    },
+    {
+      "id": "p-guyana-1",
+      "name": "Sunset Riddim",
+      "styleId": "guyana",
+      "styleName": "Guyana",
+      "tempo": 100,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "guyana/sunset-riddim/Sunset-Riddim_Drums.mp3",
+          "download": "Sunset-Riddim_Drums.mp3",
+          "durationSec": 38.65
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "guyana/sunset-riddim/Sunset-Riddim_Perc.mp3",
+          "download": "Sunset-Riddim_Perc.mp3",
+          "durationSec": 38.65
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "guyana/sunset-riddim/Sunset-Riddim_Chords.mp3",
+          "download": "Sunset-Riddim_Chords.mp3",
+          "durationSec": 38.65
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "guyana/sunset-riddim/Sunset-Riddim_Bass.mp3",
+          "download": "Sunset-Riddim_Bass.mp3",
+          "durationSec": 38.65
+        }
+      ]
+    },
+    {
+      "id": "p-guyana-2",
+      "name": "Village Dance",
+      "styleId": "guyana",
+      "styleName": "Guyana",
+      "tempo": 106,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "guyana/village-dance/Village-Dance_Drums.mp3",
+          "download": "Village-Dance_Drums.mp3",
+          "durationSec": 36.48
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "guyana/village-dance/Village-Dance_Perc.mp3",
+          "download": "Village-Dance_Perc.mp3",
+          "durationSec": 36.48
+        },
+        {
+          "id": "lead",
+          "name": "Lead",
+          "file": "guyana/village-dance/Village-Dance_Lead.mp3",
+          "download": "Village-Dance_Lead.mp3",
+          "durationSec": 36.48
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "guyana/village-dance/Village-Dance_Bass.mp3",
+          "download": "Village-Dance_Bass.mp3",
+          "durationSec": 36.48
+        }
+      ]
+    },
+    {
+      "id": "p-chutney-1",
+      "name": "Wedding Jam",
+      "styleId": "chutney",
+      "styleName": "Chutney",
+      "tempo": 146,
+      "bars": 32,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "chutney/wedding-jam/Wedding-Jam_Drums.mp3",
+          "download": "Wedding-Jam_Drums.mp3",
+          "durationSec": 52.85
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "chutney/wedding-jam/Wedding-Jam_Perc.mp3",
+          "download": "Wedding-Jam_Perc.mp3",
+          "durationSec": 52.85
+        },
+        {
+          "id": "lead",
+          "name": "Lead",
+          "file": "chutney/wedding-jam/Wedding-Jam_Lead.mp3",
+          "download": "Wedding-Jam_Lead.mp3",
+          "durationSec": 52.85
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "chutney/wedding-jam/Wedding-Jam_Bass.mp3",
+          "download": "Wedding-Jam_Bass.mp3",
+          "durationSec": 52.85
+        }
+      ]
+    },
+    {
+      "id": "p-chutney-2",
+      "name": "Strings Fete",
+      "styleId": "chutney",
+      "styleName": "Chutney",
+      "tempo": 152,
+      "bars": 32,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "chutney/strings-fete/Strings-Fete_Drums.mp3",
+          "download": "Strings-Fete_Drums.mp3",
+          "durationSec": 50.78
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "chutney/strings-fete/Strings-Fete_Perc.mp3",
+          "download": "Strings-Fete_Perc.mp3",
+          "durationSec": 50.78
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "chutney/strings-fete/Strings-Fete_Chords.mp3",
+          "download": "Strings-Fete_Chords.mp3",
+          "durationSec": 50.78
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "chutney/strings-fete/Strings-Fete_Bass.mp3",
+          "download": "Strings-Fete_Bass.mp3",
+          "durationSec": 50.78
+        }
+      ]
+    },
+    {
+      "id": "p-soca-1",
+      "name": "Road Fete",
+      "styleId": "soca",
+      "styleName": "Soca",
+      "tempo": 156,
+      "bars": 32,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "soca/road-fete/Road-Fete_Drums.mp3",
+          "download": "Road-Fete_Drums.mp3",
+          "durationSec": 49.48
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "soca/road-fete/Road-Fete_Perc.mp3",
+          "download": "Road-Fete_Perc.mp3",
+          "durationSec": 49.48
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "soca/road-fete/Road-Fete_Chords.mp3",
+          "download": "Road-Fete_Chords.mp3",
+          "durationSec": 49.48
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "soca/road-fete/Road-Fete_Bass.mp3",
+          "download": "Road-Fete_Bass.mp3",
+          "durationSec": 49.48
+        }
+      ]
+    },
+    {
+      "id": "p-soca-2",
+      "name": "Brass Wave",
+      "styleId": "soca",
+      "styleName": "Soca",
+      "tempo": 160,
+      "bars": 32,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "soca/brass-wave/Brass-Wave_Drums.mp3",
+          "download": "Brass-Wave_Drums.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "soca/brass-wave/Brass-Wave_Perc.mp3",
+          "download": "Brass-Wave_Perc.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "soca/brass-wave/Brass-Wave_Chords.mp3",
+          "download": "Brass-Wave_Chords.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "soca/brass-wave/Brass-Wave_Bass.mp3",
+          "download": "Brass-Wave_Bass.mp3",
+          "durationSec": 48.25
+        }
+      ]
+    },
+    {
+      "id": "p-dancehall-1",
+      "name": "Yard Skank",
+      "styleId": "dancehall",
+      "styleName": "Dancehall",
+      "tempo": 98,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "dancehall/yard-skank/Yard-Skank_Drums.mp3",
+          "download": "Yard-Skank_Drums.mp3",
+          "durationSec": 39.43
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "dancehall/yard-skank/Yard-Skank_Chords.mp3",
+          "download": "Yard-Skank_Chords.mp3",
+          "durationSec": 39.43
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "dancehall/yard-skank/Yard-Skank_Bass.mp3",
+          "download": "Yard-Skank_Bass.mp3",
+          "durationSec": 39.43
+        }
+      ]
+    },
+    {
+      "id": "p-dancehall-2",
+      "name": "Night Bounce",
+      "styleId": "dancehall",
+      "styleName": "Dancehall",
+      "tempo": 102,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "dancehall/night-bounce/Night-Bounce_Drums.mp3",
+          "download": "Night-Bounce_Drums.mp3",
+          "durationSec": 37.9
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "dancehall/night-bounce/Night-Bounce_Perc.mp3",
+          "download": "Night-Bounce_Perc.mp3",
+          "durationSec": 37.9
+        },
+        {
+          "id": "lead",
+          "name": "Lead",
+          "file": "dancehall/night-bounce/Night-Bounce_Lead.mp3",
+          "download": "Night-Bounce_Lead.mp3",
+          "durationSec": 37.9
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "dancehall/night-bounce/Night-Bounce_Bass.mp3",
+          "download": "Night-Bounce_Bass.mp3",
+          "durationSec": 37.9
+        }
+      ]
+    },
+    {
+      "id": "p-kompa-1",
+      "name": "Love Song",
+      "styleId": "kompa",
+      "styleName": "Kompa",
+      "tempo": 92,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "kompa/love-song/Love-Song_Drums.mp3",
+          "download": "Love-Song_Drums.mp3",
+          "durationSec": 41.99
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "kompa/love-song/Love-Song_Perc.mp3",
+          "download": "Love-Song_Perc.mp3",
+          "durationSec": 41.99
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "kompa/love-song/Love-Song_Chords.mp3",
+          "download": "Love-Song_Chords.mp3",
+          "durationSec": 41.99
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "kompa/love-song/Love-Song_Bass.mp3",
+          "download": "Love-Song_Bass.mp3",
+          "durationSec": 41.99
+        }
+      ]
+    },
+    {
+      "id": "p-kompa-2",
+      "name": "Bal Groove",
+      "styleId": "kompa",
+      "styleName": "Kompa",
+      "tempo": 96,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "kompa/bal-groove/Bal-Groove_Drums.mp3",
+          "download": "Bal-Groove_Drums.mp3",
+          "durationSec": 40.25
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "kompa/bal-groove/Bal-Groove_Perc.mp3",
+          "download": "Bal-Groove_Perc.mp3",
+          "durationSec": 40.25
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "kompa/bal-groove/Bal-Groove_Chords.mp3",
+          "download": "Bal-Groove_Chords.mp3",
+          "durationSec": 40.25
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "kompa/bal-groove/Bal-Groove_Bass.mp3",
+          "download": "Bal-Groove_Bass.mp3",
+          "durationSec": 40.25
+        }
+      ]
+    },
+    {
+      "id": "p-reggae-1",
+      "name": "One Drop Sunday",
+      "styleId": "reggae",
+      "styleName": "Reggae / Dub",
+      "tempo": 78,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "reggae/one-drop-sunday/One-Drop-Sunday_Drums.mp3",
+          "download": "One-Drop-Sunday_Drums.mp3",
+          "durationSec": 49.48
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "reggae/one-drop-sunday/One-Drop-Sunday_Chords.mp3",
+          "download": "One-Drop-Sunday_Chords.mp3",
+          "durationSec": 49.48
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "reggae/one-drop-sunday/One-Drop-Sunday_Bass.mp3",
+          "download": "One-Drop-Sunday_Bass.mp3",
+          "durationSec": 49.48
+        }
+      ]
+    },
+    {
+      "id": "p-reggae-2",
+      "name": "Dub Steppers",
+      "styleId": "reggae",
+      "styleName": "Reggae / Dub",
+      "tempo": 84,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "reggae/dub-steppers/Dub-Steppers_Drums.mp3",
+          "download": "Dub-Steppers_Drums.mp3",
+          "durationSec": 45.96
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "reggae/dub-steppers/Dub-Steppers_Perc.mp3",
+          "download": "Dub-Steppers_Perc.mp3",
+          "durationSec": 45.96
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "reggae/dub-steppers/Dub-Steppers_Chords.mp3",
+          "download": "Dub-Steppers_Chords.mp3",
+          "durationSec": 45.96
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "reggae/dub-steppers/Dub-Steppers_Bass.mp3",
+          "download": "Dub-Steppers_Bass.mp3",
+          "durationSec": 45.96
+        }
+      ]
+    },
+    {
+      "id": "p-latin-1",
+      "name": "Fuego Cha-Cha",
+      "styleId": "latin",
+      "styleName": "Latin Rock",
+      "tempo": 120,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "latin/fuego-cha-cha/Fuego-Cha-Cha_Drums.mp3",
+          "download": "Fuego-Cha-Cha_Drums.mp3",
+          "durationSec": 32.25
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "latin/fuego-cha-cha/Fuego-Cha-Cha_Perc.mp3",
+          "download": "Fuego-Cha-Cha_Perc.mp3",
+          "durationSec": 32.25
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "latin/fuego-cha-cha/Fuego-Cha-Cha_Chords.mp3",
+          "download": "Fuego-Cha-Cha_Chords.mp3",
+          "durationSec": 32.25
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "latin/fuego-cha-cha/Fuego-Cha-Cha_Bass.mp3",
+          "download": "Fuego-Cha-Cha_Bass.mp3",
+          "durationSec": 32.25
+        }
+      ]
+    },
+    {
+      "id": "p-hiphop-1",
+      "name": "Dusty Crates",
+      "styleId": "hiphop",
+      "styleName": "Hip-Hop",
+      "tempo": 90,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "hiphop/dusty-crates/Dusty-Crates_Drums.mp3",
+          "download": "Dusty-Crates_Drums.mp3",
+          "durationSec": 42.92
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "hiphop/dusty-crates/Dusty-Crates_Chords.mp3",
+          "download": "Dusty-Crates_Chords.mp3",
+          "durationSec": 42.92
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "hiphop/dusty-crates/Dusty-Crates_Bass.mp3",
+          "download": "Dusty-Crates_Bass.mp3",
+          "durationSec": 42.92
+        }
+      ]
+    },
+    {
+      "id": "p-rap-1",
+      "name": "Block Talk",
+      "styleId": "rap",
+      "styleName": "Rap",
+      "tempo": 90,
+      "bars": 16,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "rap/block-talk/Block-Talk_Drums.mp3",
+          "download": "Block-Talk_Drums.mp3",
+          "durationSec": 42.92
+        },
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "rap/block-talk/Block-Talk_Perc.mp3",
+          "download": "Block-Talk_Perc.mp3",
+          "durationSec": 42.92
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "rap/block-talk/Block-Talk_Chords.mp3",
+          "download": "Block-Talk_Chords.mp3",
+          "durationSec": 42.92
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "rap/block-talk/Block-Talk_Bass.mp3",
+          "download": "Block-Talk_Bass.mp3",
+          "durationSec": 42.92
+        }
+      ]
+    },
+    {
+      "id": "p-trap-1",
+      "name": "Night Lights",
+      "styleId": "trap",
+      "styleName": "Trap",
+      "tempo": 140,
+      "bars": 32,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "trap/night-lights/Night-Lights_Drums.mp3",
+          "download": "Night-Lights_Drums.mp3",
+          "durationSec": 55.11
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "trap/night-lights/Night-Lights_Chords.mp3",
+          "download": "Night-Lights_Chords.mp3",
+          "durationSec": 55.11
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "trap/night-lights/Night-Lights_Bass.mp3",
+          "download": "Night-Lights_Bass.mp3",
+          "durationSec": 55.11
+        }
+      ]
+    },
+    {
+      "id": "p-drill-1",
+      "name": "Cold Slide",
+      "styleId": "drill",
+      "styleName": "Drill",
+      "tempo": 140,
+      "bars": 32,
+      "stems": [
+        {
+          "id": "drums",
+          "name": "Drums",
+          "file": "drill/cold-slide/Cold-Slide_Drums.mp3",
+          "download": "Cold-Slide_Drums.mp3",
+          "durationSec": 55.11
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "drill/cold-slide/Cold-Slide_Chords.mp3",
+          "download": "Cold-Slide_Chords.mp3",
+          "durationSec": 55.11
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "drill/cold-slide/Cold-Slide_Bass.mp3",
+          "download": "Cold-Slide_Bass.mp3",
+          "durationSec": 55.11
+        }
+      ]
+    },
+    {
+      "id": "s-carnival-jouvert",
+      "name": "J'Ouvert Street",
+      "styleId": "carnival",
+      "styleName": "Dominica carnival",
+      "tempo": 160,
+      "bars": 32,
+      "stems": [
+        {
+          "id": "perc",
+          "name": "Perc",
+          "file": "carnival/j-ouvert-street/J-Ouvert-Street_Perc.mp3",
+          "download": "J-Ouvert-Street_Perc.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "chords",
+          "name": "Chords",
+          "file": "carnival/j-ouvert-street/J-Ouvert-Street_Chords.mp3",
+          "download": "J-Ouvert-Street_Chords.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "lead",
+          "name": "Lead",
+          "file": "carnival/j-ouvert-street/J-Ouvert-Street_Lead.mp3",
+          "download": "J-Ouvert-Street_Lead.mp3",
+          "durationSec": 48.25
+        },
+        {
+          "id": "bass",
+          "name": "Bass",
+          "file": "carnival/j-ouvert-street/J-Ouvert-Street_Bass.mp3",
+          "download": "J-Ouvert-Street_Bass.mp3",
+          "durationSec": 48.25
+        }
+      ]
+    }
+  ]
+}
